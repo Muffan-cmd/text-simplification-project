@@ -1,0 +1,2010 @@
+{
+  "zero_shot_v1": [
+    {
+      "index": 0,
+      "original": "One side of the armed conflicts is composed mainly of the Sudanese military and the Janjaweed, a Sudanese militia group recruited mostly from the Afro-Arab Abbala tribes of the northern Rizeigat region in Sudan.",
+      "output": "The conflict involves the Sudanese military and the Janjaweed, a militia recruited from the northern Rizeigat region."
+    },
+    {
+      "index": 1,
+      "original": "Jeddah is the principal gateway to Mecca, Islam's holiest city, which able-bodied Muslims are required to visit at least once in their lifetime.",
+      "output": "Jeddah is the main gateway to Mecca, Islam's holiest city, which all able-bodied Muslims must visit at least once."
+    },
+    {
+      "index": 2,
+      "original": "The Great Dark Spot is thought to represent a hole in the methane cloud deck of Neptune.",
+      "output": "The Great Dark Spot is likely a hole in Neptune's methane clouds."
+    },
+    {
+      "index": 3,
+      "original": "His next work, Saturday, follows an especially eventful day in the life of a successful neurosurgeon.",
+      "output": "His next book, Saturday, follows an eventful day in the life of a successful brain surgeon."
+    },
+    {
+      "index": 4,
+      "original": "The tarantula, the trickster character, spun a black cord and, attaching it to the ball, crawled away fast to the east, pulling on the cord with all his strength.",
+      "output": "The trickster tarantula attached a black cord to the ball and crawled east, pulling it with all his strength."
+    },
+    {
+      "index": 5,
+      "original": "There he died six weeks later, on 13 January 888.",
+      "output": "He died there six weeks later, on 13 January 888."
+    },
+    {
+      "index": 6,
+      "original": "They are culturally akin to the coastal peoples of Papua New Guinea.",
+      "output": "They share a similar culture to the coastal people of Papua New Guinea."
+    },
+    {
+      "index": 7,
+      "original": "Since 2000, the recipient of the Kate Greenaway Medal has also been presented with the Colin Mears Award to the value of £5000.",
+      "output": "Since 2000, winners of the Kate Greenaway Medal have also received the £5,000 Colin Mears Award."
+    },
+    {
+      "index": 8,
+      "original": "Following the drummers are dancers, who often play the sogo (a tiny drum that makes almost no sound) and tend to have more elaborate — even acrobatic — choreography.",
+      "output": "Dancers follow the drummers, performing acrobatic routines while playing the quiet sogo drum."
+    },
+    {
+      "index": 9,
+      "original": "The spacecraft consists of two main elements: the NASA Cassini orbiter, named after the Italian-French astronomer Giovanni Domenico Cassini, and the ESA Huygens probe, named after the Dutch astronomer, mathematician and physicist Christiaan Huygens.",
+      "output": "The spacecraft has two main parts: NASA's Cassini orbiter, named after Giovanni Domenico Cassini, and the ESA's Huygens probe, named after Christiaan Huygens."
+    },
+    {
+      "index": 10,
+      "original": "Alessandro (\"Sandro\") Mazzola (born 8 November 1942) is an Italian former football player.",
+      "output": "Alessandro \"Sandro\" Mazzola (born 8 November 1942) is a retired Italian football player."
+    },
+    {
+      "index": 11,
+      "original": "It was originally thought that the debris thrown up by the collision filled in the smaller craters.",
+      "output": "Scientists once thought debris from the collision filled the smaller craters."
+    },
+    {
+      "index": 12,
+      "original": "Graham attended Wheaton College from 1939 to 1943, when he graduated with a BA in anthropology.",
+      "output": "Graham graduated from Wheaton College with an anthropology degree in 1943."
+    },
+    {
+      "index": 13,
+      "original": "However, the BZÖ differs a bit in comparison to the Freedom Party, as is in favor of a referendum about the Lisbon Treaty but against an EU-Withdrawal.",
+      "output": "However, the BZÖ differs from the Freedom Party because it supports a referendum on the Lisbon Treaty but opposes leaving the EU."
+    },
+    {
+      "index": 14,
+      "original": "Many species had vanished by the end of the nineteenth century, with European settlement.",
+      "output": "Many species went extinct by the end of the nineteenth century due to European settlement."
+    },
+    {
+      "index": 15,
+      "original": "In 1987 Wexler was inducted into the Rock and Roll Hall of Fame.",
+      "output": "Wexler was inducted into the Rock and Roll Hall of Fame in 1987."
+    },
+    {
+      "index": 16,
+      "original": "In its pure form, dextromethorphan occurs as a white powder.",
+      "output": "Pure dextromethorphan is a white powder."
+    },
+    {
+      "index": 17,
+      "original": "Admission to Tsinghua is extremely competitive.",
+      "output": "Getting into Tsinghua is very hard."
+    },
+    {
+      "index": 18,
+      "original": "Today NRC is organised as an independent, private foundation.",
+      "output": "Today, NRC is an independent, private foundation."
+    },
+    {
+      "index": 19,
+      "original": "It is situated at the coast of the Baltic Sea, where it encloses the city of Stralsund.",
+      "output": "It is located on the Baltic Sea coast, surrounding the city of Stralsund."
+    },
+    {
+      "index": 20,
+      "original": "He was also named 1982 \"Sportsman of the Year\" by Sports Illustrated.",
+      "output": "Sports Illustrated named him \"Sportsman of the Year\" in 1982."
+    },
+    {
+      "index": 21,
+      "original": "Fives is a British sport believed to derive from the same origins as many racquet sports.",
+      "output": "Fives is a British sport that likely shares the same roots as many racquet sports."
+    },
+    {
+      "index": 22,
+      "original": "For example, King Bhumibol was born on Monday, so on his birthday throughout Thailand will be decorated with yellow color.",
+      "output": "For example, King Bhumibol was born on a Monday, so Thailand is decorated with yellow on his birthday."
+    },
+    {
+      "index": 23,
+      "original": "Both names became defunct in 2007 when they were merged into The National Museum of Scotland.",
+      "output": "Both names were discontinued in 2007 when they merged into The National Museum of Scotland."
+    },
+    {
+      "index": 24,
+      "original": "Nevertheless, Tagore emulated numerous styles, including craftwork from northern New Ireland, Haida carvings from the west coast of Canada (British Columbia), and woodcuts by Max Pechstein.",
+      "output": "Tagore was inspired by many styles, including northern New Ireland crafts, Canadian Haida carvings, and Max Pechstein’s woodcuts."
+    },
+    {
+      "index": 25,
+      "original": "On October 14, 1960, Presidential candidate John F. Kennedy proposed the concept of what became the Peace Corps on the steps of Michigan Union.",
+      "output": "On October 14, 1960, presidential candidate John F. Kennedy proposed the Peace Corps at the Michigan Union."
+    },
+    {
+      "index": 26,
+      "original": "She performed for President Reagan in 1988's Great Performances at the White House series, which aired on the Public Broadcasting Service.",
+      "output": "In 1988, she performed for President Reagan on the PBS series \"Great Performances at the White House.\""
+    },
+    {
+      "index": 27,
+      "original": "Perry Saturn (with Terri) defeated Eddie Guerrero (with Chyna) to win the WWF European Championship (8:10) Saturn pinned Guerrero after a Diving elbow drop.",
+      "output": "Perry Saturn, accompanied by Terri, defeated Eddie Guerrero, accompanied by Chyna, in 8:10 to win the WWF European Championship after a diving elbow drop."
+    },
+    {
+      "index": 28,
+      "original": "She remained in the United States until 1927 when she and her husband returned to France.",
+      "output": "She stayed in the United States until she and her husband returned to France in 1927."
+    },
+    {
+      "index": 29,
+      "original": "Despina was discovered in late July, 1989 from the images taken by the Voyager 2 probe.",
+      "output": "Voyager 2 discovered Despina in late July 1989."
+    },
+    {
+      "index": 30,
+      "original": "The first Italian Grand Prix motor racing championship took place on 4 September 1921 at Brescia.",
+      "output": "The first Italian Grand Prix was held on 4 September 1921 in Brescia."
+    },
+    {
+      "index": 31,
+      "original": "He also completed two collections of short stories entitled The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales.",
+      "output": "He also wrote two short story collections: The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales."
+    },
+    {
+      "index": 32,
+      "original": "At the Voyager 2 images Ophelia appears as an elongated object, the major axis pointing towards Uranus.",
+      "output": "In Voyager 2 images, Ophelia looks like an elongated object pointing toward Uranus."
+    },
+    {
+      "index": 33,
+      "original": "The British decided to eliminate him and take the land by force.",
+      "output": "The British decided to kill him and seize the land by force."
+    },
+    {
+      "index": 34,
+      "original": "Some towns on the Eyre Highway in the south-east corner of Western Australia, between the South Australian border almost as far as Caiguna, do not follow official Western Australian time.",
+      "output": "Some towns on the Eyre Highway in south-east Western Australia, between the South Australian border and Caiguna, do not use official Western Australian time."
+    },
+    {
+      "index": 35,
+      "original": "In architectural decoration Small pieces of colored and iridescent shell have been used to create mosaics and inlays, which have been used to decorate walls, furniture and boxes.",
+      "output": "Small pieces of colorful, iridescent shell are used to create mosaics and inlays for decorating walls, furniture, and boxes."
+    },
+    {
+      "index": 36,
+      "original": "The other incorporated cities on the Palos Verdes Peninsula include Rancho Palos Verdes, Rolling Hills Estates and Rolling Hills.",
+      "output": "The other cities on the Palos Verdes Peninsula are Rancho Palos Verdes, Rolling Hills Estates, and Rolling Hills."
+    },
+    {
+      "index": 37,
+      "original": "Fearing that Drek will destroy the galaxy, Clank asks Ratchet to help him find the famous superhero Captain Qwark, in an effort to stop Drek.",
+      "output": "Fearing Drek will destroy the galaxy, Clank asks Ratchet to help him find Captain Qwark to stop him."
+    },
+    {
+      "index": 38,
+      "original": "It is not actually a true louse.",
+      "output": "It is not a real louse."
+    },
+    {
+      "index": 39,
+      "original": "He advocates applying a user-centered design process in product development cycles and also works towards popularizing interaction design as a mainstream discipline.",
+      "output": "He promotes user-centered design in product development and works to make interaction design a mainstream field."
+    },
+    {
+      "index": 40,
+      "original": "It is theoretically possible that the other editors who may have reported you, and the administrator who blocked you, are part of a conspiracy against someone half a world away they've never met in person.",
+      "output": "It is unlikely that the editors and the administrator are conspiring against someone they have never met."
+    },
+    {
+      "index": 41,
+      "original": "Working Group I: Assesses scientific aspects of the climate system and climate change.",
+      "output": "Working Group I: Assesses the science of the climate system and climate change."
+    },
+    {
+      "index": 42,
+      "original": "The island chain forms part of the Hebrides, separated from the Scottish mainland and from the Inner Hebrides by the stormy waters of the Minch, the Little Minch and the Sea of the Hebrides.",
+      "output": "These islands are part of the Hebrides, separated from the Scottish mainland and the Inner Hebrides by stormy seas."
+    },
+    {
+      "index": 43,
+      "original": "Orton and his wife welcomed Alanna Marie Orton on July 12, 2008.",
+      "output": "Orton and his wife had a daughter, Alanna Marie Orton, on July 12, 2008."
+    },
+    {
+      "index": 44,
+      "original": "Formal minor planet designations are number-name combinations overseen by the Minor Planet Center, a branch of the IAU.",
+      "output": "The Minor Planet Center, part of the IAU, assigns official names and numbers to minor planets."
+    },
+    {
+      "index": 45,
+      "original": "By early on September 30, wind shear began to dramatically increase and a weakening trend began.",
+      "output": "By early September 30, wind shear increased and the storm began to weaken."
+    },
+    {
+      "index": 46,
+      "original": "Each entry has a datum (a nugget of data) which is a copy of the datum in some backing store.",
+      "output": "Each entry contains a copy of data from a storage source."
+    },
+    {
+      "index": 47,
+      "original": "As a result, although many mosques will not enforce violations, both men and women when attending a mosque must adhere to these guidelines.",
+      "output": "Although many mosques may not enforce these rules, both men and women should still follow them."
+    },
+    {
+      "index": 48,
+      "original": "Mariel of Redwall is a fantasy novel by Brian Jacques, published in 1991.",
+      "output": "Brian Jacques published the fantasy novel Mariel of Redwall in 1991."
+    },
+    {
+      "index": 49,
+      "original": "Ryan Prosser (born 10 July, 1988) is a professional rugby union player for Bristol Rugby in the Guinness Premiership.",
+      "output": "Ryan Prosser, born July 10, 1988, is a professional rugby player for Bristol Rugby."
+    },
+    {
+      "index": 50,
+      "original": "Like previous assessment reports, it consists of four reports, three of them from its working groups.",
+      "output": "Like previous versions, this consists of four reports, three of which are from its working groups."
+    },
+    {
+      "index": 51,
+      "original": "Their granddaughter Hélène Langevin-Joliot is a professor of nuclear physics at the University of Paris, and their grandson Pierre Joliot, who was named after Pierre Curie, is a noted biochemist.",
+      "output": "Their grandchildren are both scientists: Hélène Langevin-Joliot is a nuclear physics professor at the University of Paris, and Pierre Joliot is a noted biochemist."
+    },
+    {
+      "index": 52,
+      "original": "This stamp remained the standard letter stamp for the remainder of Victoria's reign, and vast quantities were printed.",
+      "output": "This stamp remained the standard for the rest of Victoria's reign, and many were printed."
+    },
+    {
+      "index": 53,
+      "original": "The International Fight League was an American mixed martial arts (MMA) promotion billed as the world's first MMA league.",
+      "output": "The International Fight League was the world's first mixed martial arts (MMA) league."
+    },
+    {
+      "index": 54,
+      "original": "Giardia lamblia (synonymous with Lamblia intestinalis and Giardia duodenalis) is a flagellated protozoan parasite that colonises and reproduces in the small intestine, causing giardiasis.",
+      "output": "Giardia lamblia is a parasite that lives and reproduces in the small intestine, causing an illness called giardiasis."
+    },
+    {
+      "index": 55,
+      "original": "Aside from this, Cameron has often worked in Christian-themed productions, among them the post-Rapture films Left Behind: The Movie, Left Behind II: Tribulation Force, and Left Behind: World at War, in which he plays Cameron \"Buck\" Williams.",
+      "output": "Cameron also frequently appeared in Christian films, including the *Left Behind* trilogy, where he played the character \"Buck\" Williams."
+    },
+    {
+      "index": 56,
+      "original": "This was the area east of the mouth of the Vistula River, later sometimes called \"Prussia proper\".",
+      "output": "This area, east of the Vistula River's mouth, was later known as \"Prussia proper.\""
+    },
+    {
+      "index": 57,
+      "original": "After graduation he returned to Yerevan to teach at the local Conservatory and later he was appointed artistic director of the Armenian Philarmonic Orchestra.",
+      "output": "After graduation, he returned to Yerevan to teach at the Conservatory and later became artistic director of the Armenian Philharmonic Orchestra."
+    },
+    {
+      "index": 58,
+      "original": "The story of Christmas is based on the biblical accounts given in the Gospel of Matthew, namely - and the Gospel of Luke, specifically -.",
+      "output": "The Christmas story comes from the Gospels of Matthew and Luke."
+    },
+    {
+      "index": 59,
+      "original": "Weelkes was later to find himself in trouble with the Chichester Cathedral authorities for his heavy drinking and immoderate behaviour.",
+      "output": "Chichester Cathedral authorities later punished Weelkes for his heavy drinking and poor behavior."
+    },
+    {
+      "index": 60,
+      "original": "So far the 'celebrity' episodes have included Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady and Lee Ryan.",
+      "output": "Previous celebrity episodes have featured Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady, and Lee Ryan."
+    },
+    {
+      "index": 61,
+      "original": "It was discovered by Stephen P. Synnott in images from the Voyager 1 space probe taken on March 5, 1979 while orbiting around Jupiter.",
+      "output": "Stephen P. Synnott discovered it in images taken by the Voyager 1 space probe while it orbited Jupiter on March 5, 1979."
+    },
+    {
+      "index": 62,
+      "original": "Gomaespuma was a Spanish radio show, hosted by Juan Luis Cano and Guillermo Fesser.",
+      "output": "Juan Luis Cano and Guillermo Fesser hosted the Spanish radio show Gomaespuma."
+    },
+    {
+      "index": 63,
+      "original": "On 16 June 2009, the official release date of The Resistance was announced on the band's website.",
+      "output": "The band announced the release date of The Resistance on their website on 16 June 2009."
+    },
+    {
+      "index": 64,
+      "original": "He is also a member of another Jungiery boyband 183 Club.",
+      "output": "He is also a member of the boyband 183 Club."
+    },
+    {
+      "index": 65,
+      "original": "The Apostolic Tradition, attributed to the theologian Hippolytus, attests the singing of Hallel psalms with Alleluia as the refrain in early Christian agape feasts.",
+      "output": "The Apostolic Tradition, written by Hippolytus, states that early Christians sang Hallel psalms with \"Alleluia\" at feasts."
+    },
+    {
+      "index": 66,
+      "original": "In return, Rollo swore fealty to Charles, converted to Christianity, and undertook to defend the northern region of France against the incursions of other Viking groups.",
+      "output": "In return, Rollo swore loyalty to Charles, became a Christian, and promised to defend northern France against other Viking raids."
+    },
+    {
+      "index": 67,
+      "original": "It is derived from Voice of America (VoA) Special English.",
+      "output": "It comes from Voice of America (VoA) Special English."
+    },
+    {
+      "index": 68,
+      "original": "Disney received a full-size Oscar statuette and seven miniature ones, presented to him by 10-year-old child actress Shirley Temple.",
+      "output": "Shirley Temple, a 10-year-old actress, presented Disney with one full-size Oscar and seven miniature ones."
+    },
+    {
+      "index": 69,
+      "original": "It was the first asteroid to be discovered by a spacecraft.",
+      "output": "It was the first asteroid discovered by a spacecraft."
+    },
+    {
+      "index": 70,
+      "original": "Hinterrhein is an administrative district in the canton of Graubünden, Switzerland.",
+      "output": "Hinterrhein is a district in the Swiss canton of Graubünden."
+    },
+    {
+      "index": 71,
+      "original": "It continues as the Bohemian Switzerland in the Czech Republic.",
+      "output": "It continues as Bohemian Switzerland in the Czech Republic."
+    },
+    {
+      "index": 72,
+      "original": "This leads to consumer confusion when 220 (1,048,576) bytes is referenced as 1 MB (megabyte) instead of 1 MiB.",
+      "output": "This causes confusion because 1,048,576 bytes is often called 1 MB instead of 1 MiB."
+    },
+    {
+      "index": 73,
+      "original": "The incident has been the subject of numerous reports as to ethics in scholarship.",
+      "output": "Many reports have questioned the ethics of this incident."
+    },
+    {
+      "index": 74,
+      "original": "They are castrated so that the animal may be more docile or may put on weight more quickly.",
+      "output": "They are castrated to make them calmer or help them gain weight faster."
+    },
+    {
+      "index": 75,
+      "original": "Seventh sons have strong \"knacks\" (specific magical abilities), and seventh sons of seventh sons are both extraordinarily rare and powerful.",
+      "output": "Seventh sons have special magical abilities, and the seventh son of a seventh son is both extremely rare and powerful."
+    },
+    {
+      "index": 76,
+      "original": "Benchmarking conducted by PassMark Software highlights the 2009 version's 52 second install time, 32 second scan time, and 7 MB memory utilization.",
+      "output": "PassMark Software’s tests show that the 2009 version installs in 52 seconds, scans in 32 seconds, and uses 7 MB of memory."
+    },
+    {
+      "index": 77,
+      "original": "Volterra is a town in the Tuscany region of Italy.",
+      "output": "Volterra is a town in Tuscany, Italy."
+    },
+    {
+      "index": 78,
+      "original": "Historically, the sensations of itch and pain have not been considered to be independent of each other until recently, where it was found that itch has several features in common with pain, but exhibits notable differences.",
+      "output": "Until recently, itch and pain were thought to be the same, but new research shows they share some features while remaining distinct."
+    },
+    {
+      "index": 79,
+      "original": "The tongue is sticky because of the presence of glycoprotein-rich mucous, which both lubricates movement in and out of the snout and helps to catch ants and termites, which adhere to it.",
+      "output": "The tongue is sticky because of its mucous coating, which helps it move easily and catch ants and termites."
+    },
+    {
+      "index": 80,
+      "original": "The same tram had derailed on 30 May 2006 at Starr Gate loop during previous trials.",
+      "output": "The same tram derailed at Starr Gate loop during earlier trials on 30 May 2006."
+    },
+    {
+      "index": 81,
+      "original": "There are statues of Sir Alf Ramsey and Sir Bobby Robson, both former Ipswich Town and England managers, outside the ground.",
+      "output": "Statues of former Ipswich Town and England managers Sir Alf Ramsey and Sir Bobby Robson stand outside the ground."
+    },
+    {
+      "index": 82,
+      "original": "Take the square root of the variance.",
+      "output": "Find the square root of the variance."
+    },
+    {
+      "index": 83,
+      "original": "Volunteers provided food, blankets, water, children's toys, massages, and a live rock band performance for those at the stadium.",
+      "output": "Volunteers provided food, blankets, water, toys, massages, and live music for the people at the stadium."
+    },
+    {
+      "index": 84,
+      "original": "Vouvray-sur-Huisne is a commune in the Sarthe department in the region of Pays-de-la-Loire in northwestern France.",
+      "output": "Vouvray-sur-Huisne is a town in northwestern France."
+    },
+    {
+      "index": 85,
+      "original": "If there are no strong land use controls, buildings are built along a bypass, converting it into an ordinary town road, and the bypass may eventually become as congested as the local streets it was intended to avoid.",
+      "output": "Without strict land use controls, new buildings often turn bypasses into ordinary roads, making them just as congested as the streets they were meant to replace."
+    },
+    {
+      "index": 86,
+      "original": "It is also a starting point for people wanting to explore Cooktown, Cape York Peninsula, and the Atherton Tableland.",
+      "output": "It is also a great starting point for exploring Cooktown, Cape York Peninsula, and the Atherton Tableland."
+    },
+    {
+      "index": 87,
+      "original": "Bruises often induce pain but are not normally dangerous.",
+      "output": "Bruises often hurt but are usually not dangerous."
+    },
+    {
+      "index": 88,
+      "original": "None of the authors, contributors, sponsors, administrators, vandals, or anyone else connected with Wikipedia, in any way whatsoever, can be responsible for your use of the information contained in or linked from these web pages.",
+      "output": "Wikipedia and its contributors are not responsible for how you use the information on this site."
+    },
+    {
+      "index": 89,
+      "original": "George Frideric Handel also served as Kapellmeister for George, Elector of Hanover (who eventually became George I of Great Britain).",
+      "output": "George Frideric Handel also served as the Kapellmeister for George, Elector of Hanover, who later became King George I of Great Britain."
+    },
+    {
+      "index": 90,
+      "original": "Their eyes are quite small, and their visual acuity is poor.",
+      "output": "They have small eyes and poor vision."
+    },
+    {
+      "index": 91,
+      "original": "They are rivaled as biological materials in toughness only by chitin.",
+      "output": "Only chitin is tougher as a biological material."
+    },
+    {
+      "index": 92,
+      "original": "Oregano is an indispensable ingredient in Greek cuisine.",
+      "output": "Oregano is an essential ingredient in Greek cooking."
+    },
+    {
+      "index": 93,
+      "original": "Tickets can be retailed for National Rail services, the Docklands Light Railway and on Oyster card.",
+      "output": "You can buy tickets for National Rail, the Docklands Light Railway, and Oyster cards."
+    },
+    {
+      "index": 94,
+      "original": "These works he produced and published himself, whilst his much larger woodcuts were mostly commissioned work.",
+      "output": "He produced and published these works himself, while most of his larger woodcuts were commissioned."
+    },
+    {
+      "index": 95,
+      "original": "The historical method comprises the techniques and guidelines by which historians use primary sources and other evidence to research and then to write history.",
+      "output": "The historical method is the process historians use to research and write history using primary sources and other evidence."
+    },
+    {
+      "index": 96,
+      "original": "The sheer weight of the continental icecap sitting on top of Lake Vostok is believed to contribute to the high oxygen concentration.",
+      "output": "The heavy ice sheet over Lake Vostok likely causes the high oxygen levels."
+    },
+    {
+      "index": 97,
+      "original": "As of 2000, the population was 89,148.",
+      "output": "The population was 89,148 in 2000."
+    },
+    {
+      "index": 98,
+      "original": "Aliteracy (sometimes spelled alliteracy) is the state of being able to read but being uninterested in doing so.",
+      "output": "Aliteracy is when someone can read but chooses not to."
+    },
+    {
+      "index": 99,
+      "original": "Mifepristone is a synthetic steroid compound used as a pharmaceutical.",
+      "output": "Mifepristone is a synthetic drug."
+    }
+  ],
+  "zero_shot_v2": [
+    {
+      "index": 0,
+      "original": "One side of the armed conflicts is composed mainly of the Sudanese military and the Janjaweed, a Sudanese militia group recruited mostly from the Afro-Arab Abbala tribes of the northern Rizeigat region in Sudan.",
+      "output": "One side of the war consists of the Sudanese military and the Janjaweed, a militia made up mostly of Abbala tribesmen from northern Sudan."
+    },
+    {
+      "index": 1,
+      "original": "Jeddah is the principal gateway to Mecca, Islam's holiest city, which able-bodied Muslims are required to visit at least once in their lifetime.",
+      "output": "Jeddah is the main entry point to Mecca, the holiest city in Islam that all able-bodied Muslims must visit once."
+    },
+    {
+      "index": 2,
+      "original": "The Great Dark Spot is thought to represent a hole in the methane cloud deck of Neptune.",
+      "output": "The Great Dark Spot is likely a hole in Neptune’s methane clouds."
+    },
+    {
+      "index": 3,
+      "original": "His next work, Saturday, follows an especially eventful day in the life of a successful neurosurgeon.",
+      "output": "His next book, Saturday, follows one busy day in a surgeon's life."
+    },
+    {
+      "index": 4,
+      "original": "The tarantula, the trickster character, spun a black cord and, attaching it to the ball, crawled away fast to the east, pulling on the cord with all his strength.",
+      "output": "The trickster tarantula tied a black string to the ball and pulled it quickly toward the east."
+    },
+    {
+      "index": 5,
+      "original": "There he died six weeks later, on 13 January 888.",
+      "output": "He died there six weeks later, on 13 January 888."
+    },
+    {
+      "index": 6,
+      "original": "They are culturally akin to the coastal peoples of Papua New Guinea.",
+      "output": "They are similar to the coastal people of Papua New Guinea."
+    },
+    {
+      "index": 7,
+      "original": "Since 2000, the recipient of the Kate Greenaway Medal has also been presented with the Colin Mears Award to the value of £5000.",
+      "output": "Since 2000, Kate Greenaway Medal winners also receive the £5000 Colin Mears Award."
+    },
+    {
+      "index": 8,
+      "original": "Following the drummers are dancers, who often play the sogo (a tiny drum that makes almost no sound) and tend to have more elaborate — even acrobatic — choreography.",
+      "output": "After the drummers come dancers who use small, quiet drums and perform complex, acrobatic moves."
+    },
+    {
+      "index": 9,
+      "original": "The spacecraft consists of two main elements: the NASA Cassini orbiter, named after the Italian-French astronomer Giovanni Domenico Cassini, and the ESA Huygens probe, named after the Dutch astronomer, mathematician and physicist Christiaan Huygens.",
+      "output": "The spacecraft has two main parts: NASA’s Cassini orbiter and ESA’s Huygens probe, both named after famous astronomers."
+    },
+    {
+      "index": 10,
+      "original": "Alessandro (\"Sandro\") Mazzola (born 8 November 1942) is an Italian former football player.",
+      "output": "Sandro Mazzola, born November 8, 1942, is a retired Italian football player."
+    },
+    {
+      "index": 11,
+      "original": "It was originally thought that the debris thrown up by the collision filled in the smaller craters.",
+      "output": "People once thought that debris from the crash filled the smaller craters."
+    },
+    {
+      "index": 12,
+      "original": "Graham attended Wheaton College from 1939 to 1943, when he graduated with a BA in anthropology.",
+      "output": "Graham studied at Wheaton College from 1939 to 1943, when he earned a degree in anthropology."
+    },
+    {
+      "index": 13,
+      "original": "However, the BZÖ differs a bit in comparison to the Freedom Party, as is in favor of a referendum about the Lisbon Treaty but against an EU-Withdrawal.",
+      "output": "However, the BZÖ differs from the Freedom Party because it wants a referendum on the Lisbon Treaty but opposes leaving the EU."
+    },
+    {
+      "index": 14,
+      "original": "Many species had vanished by the end of the nineteenth century, with European settlement.",
+      "output": "Many species died out by the late 1800s due to European settlement."
+    },
+    {
+      "index": 15,
+      "original": "In 1987 Wexler was inducted into the Rock and Roll Hall of Fame.",
+      "output": "Wexler joined the Rock and Roll Hall of Fame in 1987."
+    },
+    {
+      "index": 16,
+      "original": "In its pure form, dextromethorphan occurs as a white powder.",
+      "output": "Pure dextromethorphan is a white powder."
+    },
+    {
+      "index": 17,
+      "original": "Admission to Tsinghua is extremely competitive.",
+      "output": "Getting into Tsinghua is very hard."
+    },
+    {
+      "index": 18,
+      "original": "Today NRC is organised as an independent, private foundation.",
+      "output": "Today, NRC is an independent private foundation."
+    },
+    {
+      "index": 19,
+      "original": "It is situated at the coast of the Baltic Sea, where it encloses the city of Stralsund.",
+      "output": "It is on the Baltic coast, surrounding the city of Stralsund."
+    },
+    {
+      "index": 20,
+      "original": "He was also named 1982 \"Sportsman of the Year\" by Sports Illustrated.",
+      "output": "Sports Illustrated named him \"Sportsman of the Year\" in 1982."
+    },
+    {
+      "index": 21,
+      "original": "Fives is a British sport believed to derive from the same origins as many racquet sports.",
+      "output": "Fives is a British sport with roots similar to many racquet sports."
+    },
+    {
+      "index": 22,
+      "original": "For example, King Bhumibol was born on Monday, so on his birthday throughout Thailand will be decorated with yellow color.",
+      "output": "For example, King Bhumibol was born on a Monday, so Thailand decorates with yellow on his birthday."
+    },
+    {
+      "index": 23,
+      "original": "Both names became defunct in 2007 when they were merged into The National Museum of Scotland.",
+      "output": "Both names ended in 2007 when they merged into The National Museum of Scotland."
+    },
+    {
+      "index": 24,
+      "original": "Nevertheless, Tagore emulated numerous styles, including craftwork from northern New Ireland, Haida carvings from the west coast of Canada (British Columbia), and woodcuts by Max Pechstein.",
+      "output": "Tagore used many styles, including art from New Ireland, Haida carvings from Canada, and woodcuts by Max Pechstein."
+    },
+    {
+      "index": 25,
+      "original": "On October 14, 1960, Presidential candidate John F. Kennedy proposed the concept of what became the Peace Corps on the steps of Michigan Union.",
+      "output": "On October 14, 1960, John F. Kennedy proposed the Peace Corps at the Michigan Union."
+    },
+    {
+      "index": 26,
+      "original": "She performed for President Reagan in 1988's Great Performances at the White House series, which aired on the Public Broadcasting Service.",
+      "output": "She performed for President Reagan on PBS’s \"Great Performances at the White House\" in 1988."
+    },
+    {
+      "index": 27,
+      "original": "Perry Saturn (with Terri) defeated Eddie Guerrero (with Chyna) to win the WWF European Championship (8:10) Saturn pinned Guerrero after a Diving elbow drop.",
+      "output": "Perry Saturn beat Eddie Guerrero with a diving elbow drop to win the WWF European Championship."
+    },
+    {
+      "index": 28,
+      "original": "She remained in the United States until 1927 when she and her husband returned to France.",
+      "output": "She stayed in the U.S. until 1927, when she and her husband moved back to France."
+    },
+    {
+      "index": 29,
+      "original": "Despina was discovered in late July, 1989 from the images taken by the Voyager 2 probe.",
+      "output": "Voyager 2 took pictures in late July 1989 that led to the discovery of Despina."
+    },
+    {
+      "index": 30,
+      "original": "The first Italian Grand Prix motor racing championship took place on 4 September 1921 at Brescia.",
+      "output": "The first Italian Grand Prix was held in Brescia on September 4, 1921."
+    },
+    {
+      "index": 31,
+      "original": "He also completed two collections of short stories entitled The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales.",
+      "output": "He also wrote two short story collections: The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales."
+    },
+    {
+      "index": 32,
+      "original": "At the Voyager 2 images Ophelia appears as an elongated object, the major axis pointing towards Uranus.",
+      "output": "In Voyager 2 images, Ophelia looks long and points toward Uranus."
+    },
+    {
+      "index": 33,
+      "original": "The British decided to eliminate him and take the land by force.",
+      "output": "The British decided to kill him and seize the land by force."
+    },
+    {
+      "index": 34,
+      "original": "Some towns on the Eyre Highway in the south-east corner of Western Australia, between the South Australian border almost as far as Caiguna, do not follow official Western Australian time.",
+      "output": "Some towns near the South Australian border in Western Australia do not use official Western Australian time."
+    },
+    {
+      "index": 35,
+      "original": "In architectural decoration Small pieces of colored and iridescent shell have been used to create mosaics and inlays, which have been used to decorate walls, furniture and boxes.",
+      "output": "Small pieces of colorful, shiny shell are used to decorate walls, furniture, and boxes with mosaics and inlays."
+    },
+    {
+      "index": 36,
+      "original": "The other incorporated cities on the Palos Verdes Peninsula include Rancho Palos Verdes, Rolling Hills Estates and Rolling Hills.",
+      "output": "Other cities on the Palos Verdes Peninsula are Rancho Palos Verdes, Rolling Hills Estates, and Rolling Hills."
+    },
+    {
+      "index": 37,
+      "original": "Fearing that Drek will destroy the galaxy, Clank asks Ratchet to help him find the famous superhero Captain Qwark, in an effort to stop Drek.",
+      "output": "Fearing Drek will destroy the galaxy, Clank asks Ratchet to help him find Captain Qwark to stop him."
+    },
+    {
+      "index": 38,
+      "original": "It is not actually a true louse.",
+      "output": "It is not a real louse."
+    },
+    {
+      "index": 39,
+      "original": "He advocates applying a user-centered design process in product development cycles and also works towards popularizing interaction design as a mainstream discipline.",
+      "output": "He promotes user-centered design in product development and works to make interaction design a standard practice."
+    },
+    {
+      "index": 40,
+      "original": "It is theoretically possible that the other editors who may have reported you, and the administrator who blocked you, are part of a conspiracy against someone half a world away they've never met in person.",
+      "output": "Maybe the editors and the admin who blocked you are conspiring against a stranger far away."
+    },
+    {
+      "index": 41,
+      "original": "Working Group I: Assesses scientific aspects of the climate system and climate change.",
+      "output": "Working Group I: Studies the science of the climate and how it changes."
+    },
+    {
+      "index": 42,
+      "original": "The island chain forms part of the Hebrides, separated from the Scottish mainland and from the Inner Hebrides by the stormy waters of the Minch, the Little Minch and the Sea of the Hebrides.",
+      "output": "These islands are part of the Hebrides, separated from the Scottish mainland and the Inner Hebrides by rough seas."
+    },
+    {
+      "index": 43,
+      "original": "Orton and his wife welcomed Alanna Marie Orton on July 12, 2008.",
+      "output": "Orton and his wife had a daughter, Alanna Marie Orton, on July 12, 2008."
+    },
+    {
+      "index": 44,
+      "original": "Formal minor planet designations are number-name combinations overseen by the Minor Planet Center, a branch of the IAU.",
+      "output": "The Minor Planet Center, part of the IAU, gives minor planets official names and numbers."
+    },
+    {
+      "index": 45,
+      "original": "By early on September 30, wind shear began to dramatically increase and a weakening trend began.",
+      "output": "By early September 30, wind shear increased, and the storm began to weaken."
+    },
+    {
+      "index": 46,
+      "original": "Each entry has a datum (a nugget of data) which is a copy of the datum in some backing store.",
+      "output": "Every entry holds a copy of data from a main storage location."
+    },
+    {
+      "index": 47,
+      "original": "As a result, although many mosques will not enforce violations, both men and women when attending a mosque must adhere to these guidelines.",
+      "output": "Even though many mosques may not enforce these rules, all men and women must still follow them."
+    },
+    {
+      "index": 48,
+      "original": "Mariel of Redwall is a fantasy novel by Brian Jacques, published in 1991.",
+      "output": "Brian Jacques wrote the fantasy novel Mariel of Redwall in 1991."
+    },
+    {
+      "index": 49,
+      "original": "Ryan Prosser (born 10 July, 1988) is a professional rugby union player for Bristol Rugby in the Guinness Premiership.",
+      "output": "Ryan Prosser, born July 10, 1988, is a professional rugby player for Bristol Rugby."
+    },
+    {
+      "index": 50,
+      "original": "Like previous assessment reports, it consists of four reports, three of them from its working groups.",
+      "output": "Like earlier reports, it has four parts, three of which are from working groups."
+    },
+    {
+      "index": 51,
+      "original": "Their granddaughter Hélène Langevin-Joliot is a professor of nuclear physics at the University of Paris, and their grandson Pierre Joliot, who was named after Pierre Curie, is a noted biochemist.",
+      "output": "Their granddaughter, Hélène Langevin-Joliot, is a nuclear physics professor at the University of Paris, and their grandson, Pierre Joliot, is a famous biochemist."
+    },
+    {
+      "index": 52,
+      "original": "This stamp remained the standard letter stamp for the remainder of Victoria's reign, and vast quantities were printed.",
+      "output": "This stamp stayed the standard for the rest of Victoria's reign, and many were printed."
+    },
+    {
+      "index": 53,
+      "original": "The International Fight League was an American mixed martial arts (MMA) promotion billed as the world's first MMA league.",
+      "output": "The International Fight League was the first-ever American MMA league."
+    },
+    {
+      "index": 54,
+      "original": "Giardia lamblia (synonymous with Lamblia intestinalis and Giardia duodenalis) is a flagellated protozoan parasite that colonises and reproduces in the small intestine, causing giardiasis.",
+      "output": "Giardia is a parasite that lives and breeds in the small intestine, causing an illness called giardiasis."
+    },
+    {
+      "index": 55,
+      "original": "Aside from this, Cameron has often worked in Christian-themed productions, among them the post-Rapture films Left Behind: The Movie, Left Behind II: Tribulation Force, and Left Behind: World at War, in which he plays Cameron \"Buck\" Williams.",
+      "output": "Cameron also often acts in Christian films, such as the \"Left Behind\" series where he plays Buck Williams."
+    },
+    {
+      "index": 56,
+      "original": "This was the area east of the mouth of the Vistula River, later sometimes called \"Prussia proper\".",
+      "output": "This was the area east of the Vistula River's mouth, later called \"Prussia proper.\""
+    },
+    {
+      "index": 57,
+      "original": "After graduation he returned to Yerevan to teach at the local Conservatory and later he was appointed artistic director of the Armenian Philarmonic Orchestra.",
+      "output": "After graduating, he returned to Yerevan to teach and later became the artistic director of the Armenian Philharmonic Orchestra."
+    },
+    {
+      "index": 58,
+      "original": "The story of Christmas is based on the biblical accounts given in the Gospel of Matthew, namely - and the Gospel of Luke, specifically -.",
+      "output": "The Christmas story comes from the Gospels of Matthew and Luke in the Bible."
+    },
+    {
+      "index": 59,
+      "original": "Weelkes was later to find himself in trouble with the Chichester Cathedral authorities for his heavy drinking and immoderate behaviour.",
+      "output": "Weelkes later got in trouble with Chichester Cathedral for his heavy drinking and bad behavior."
+    },
+    {
+      "index": 60,
+      "original": "So far the 'celebrity' episodes have included Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady and Lee Ryan.",
+      "output": "Celebrity guests have included Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady, and Lee Ryan."
+    },
+    {
+      "index": 61,
+      "original": "It was discovered by Stephen P. Synnott in images from the Voyager 1 space probe taken on March 5, 1979 while orbiting around Jupiter.",
+      "output": "Stephen P. Synnott found it in Voyager 1 photos of Jupiter from March 5, 1979."
+    },
+    {
+      "index": 62,
+      "original": "Gomaespuma was a Spanish radio show, hosted by Juan Luis Cano and Guillermo Fesser.",
+      "output": "Juan Luis Cano and Guillermo Fesser hosted the Spanish radio show Gomaespuma."
+    },
+    {
+      "index": 63,
+      "original": "On 16 June 2009, the official release date of The Resistance was announced on the band's website.",
+      "output": "The band announced the release date for The Resistance on their website on June 16, 2009."
+    },
+    {
+      "index": 64,
+      "original": "He is also a member of another Jungiery boyband 183 Club.",
+      "output": "He is also in the boyband 183 Club."
+    },
+    {
+      "index": 65,
+      "original": "The Apostolic Tradition, attributed to the theologian Hippolytus, attests the singing of Hallel psalms with Alleluia as the refrain in early Christian agape feasts.",
+      "output": "Hippolytus wrote that early Christians sang psalms with \"Alleluia\" during their fellowship meals."
+    },
+    {
+      "index": 66,
+      "original": "In return, Rollo swore fealty to Charles, converted to Christianity, and undertook to defend the northern region of France against the incursions of other Viking groups.",
+      "output": "In return, Rollo swore loyalty to Charles, became a Christian, and promised to protect northern France from other Vikings."
+    },
+    {
+      "index": 67,
+      "original": "It is derived from Voice of America (VoA) Special English.",
+      "output": "It comes from Voice of America (VoA) Special English."
+    },
+    {
+      "index": 68,
+      "original": "Disney received a full-size Oscar statuette and seven miniature ones, presented to him by 10-year-old child actress Shirley Temple.",
+      "output": "Shirley Temple, a 10-year-old actress, gave Disney one full-sized Oscar and seven smaller ones."
+    },
+    {
+      "index": 69,
+      "original": "It was the first asteroid to be discovered by a spacecraft.",
+      "output": "A spacecraft discovered it first."
+    },
+    {
+      "index": 70,
+      "original": "Hinterrhein is an administrative district in the canton of Graubünden, Switzerland.",
+      "output": "Hinterrhein is a district in the Swiss canton of Graubünden."
+    },
+    {
+      "index": 71,
+      "original": "It continues as the Bohemian Switzerland in the Czech Republic.",
+      "output": "It is now called Bohemian Switzerland in the Czech Republic."
+    },
+    {
+      "index": 72,
+      "original": "This leads to consumer confusion when 220 (1,048,576) bytes is referenced as 1 MB (megabyte) instead of 1 MiB.",
+      "output": "This confuses people when 1 MB is used to mean 1,048,576 bytes instead of 1 MiB."
+    },
+    {
+      "index": 73,
+      "original": "The incident has been the subject of numerous reports as to ethics in scholarship.",
+      "output": "Many reports have questioned the ethics of this incident."
+    },
+    {
+      "index": 74,
+      "original": "They are castrated so that the animal may be more docile or may put on weight more quickly.",
+      "output": "They are neutered to make them calmer or help them gain weight faster."
+    },
+    {
+      "index": 75,
+      "original": "Seventh sons have strong \"knacks\" (specific magical abilities), and seventh sons of seventh sons are both extraordinarily rare and powerful.",
+      "output": "Seventh sons have magic, and seventh sons of seventh sons are very rare and powerful."
+    },
+    {
+      "index": 76,
+      "original": "Benchmarking conducted by PassMark Software highlights the 2009 version's 52 second install time, 32 second scan time, and 7 MB memory utilization.",
+      "output": "PassMark Software found the 2009 version took 52 seconds to install, 32 seconds to scan, and used 7 MB of memory."
+    },
+    {
+      "index": 77,
+      "original": "Volterra is a town in the Tuscany region of Italy.",
+      "output": "Volterra is a town in Tuscany, Italy."
+    },
+    {
+      "index": 78,
+      "original": "Historically, the sensations of itch and pain have not been considered to be independent of each other until recently, where it was found that itch has several features in common with pain, but exhibits notable differences.",
+      "output": "People once thought itch and pain were the same, but recent studies show they are related yet distinct."
+    },
+    {
+      "index": 79,
+      "original": "The tongue is sticky because of the presence of glycoprotein-rich mucous, which both lubricates movement in and out of the snout and helps to catch ants and termites, which adhere to it.",
+      "output": "The tongue is sticky because of mucus that helps it move easily and traps ants and termites."
+    },
+    {
+      "index": 80,
+      "original": "The same tram had derailed on 30 May 2006 at Starr Gate loop during previous trials.",
+      "output": "This same tram derailed at Starr Gate loop during earlier tests on 30 May 2006."
+    },
+    {
+      "index": 81,
+      "original": "There are statues of Sir Alf Ramsey and Sir Bobby Robson, both former Ipswich Town and England managers, outside the ground.",
+      "output": "Statues of former Ipswich and England managers Sir Alf Ramsey and Sir Bobby Robson stand outside the stadium."
+    },
+    {
+      "index": 82,
+      "original": "Take the square root of the variance.",
+      "output": "Find the square root of the variance."
+    },
+    {
+      "index": 83,
+      "original": "Volunteers provided food, blankets, water, children's toys, massages, and a live rock band performance for those at the stadium.",
+      "output": "Volunteers brought food, blankets, water, toys, massages, and a live band to the people at the stadium."
+    },
+    {
+      "index": 84,
+      "original": "Vouvray-sur-Huisne is a commune in the Sarthe department in the region of Pays-de-la-Loire in northwestern France.",
+      "output": "Vouvray-sur-Huisne is a town in northwestern France."
+    },
+    {
+      "index": 85,
+      "original": "If there are no strong land use controls, buildings are built along a bypass, converting it into an ordinary town road, and the bypass may eventually become as congested as the local streets it was intended to avoid.",
+      "output": "Without strict building rules, a bypass will get crowded, just like the local streets it was meant to replace."
+    },
+    {
+      "index": 86,
+      "original": "It is also a starting point for people wanting to explore Cooktown, Cape York Peninsula, and the Atherton Tableland.",
+      "output": "It is also a base for visiting Cooktown, Cape York Peninsula, and the Atherton Tableland."
+    },
+    {
+      "index": 87,
+      "original": "Bruises often induce pain but are not normally dangerous.",
+      "output": "Bruises often hurt, but they are usually not dangerous."
+    },
+    {
+      "index": 88,
+      "original": "None of the authors, contributors, sponsors, administrators, vandals, or anyone else connected with Wikipedia, in any way whatsoever, can be responsible for your use of the information contained in or linked from these web pages.",
+      "output": "No one connected to Wikipedia is responsible for how you use the information on this site."
+    },
+    {
+      "index": 89,
+      "original": "George Frideric Handel also served as Kapellmeister for George, Elector of Hanover (who eventually became George I of Great Britain).",
+      "output": "Handel was also the music director for George, Elector of Hanover, who later became King George I of Great Britain."
+    },
+    {
+      "index": 90,
+      "original": "Their eyes are quite small, and their visual acuity is poor.",
+      "output": "Their eyes are small, and they cannot see well."
+    },
+    {
+      "index": 91,
+      "original": "They are rivaled as biological materials in toughness only by chitin.",
+      "output": "Only chitin is as tough as these materials."
+    },
+    {
+      "index": 92,
+      "original": "Oregano is an indispensable ingredient in Greek cuisine.",
+      "output": "Oregano is essential in Greek cooking."
+    },
+    {
+      "index": 93,
+      "original": "Tickets can be retailed for National Rail services, the Docklands Light Railway and on Oyster card.",
+      "output": "You can buy tickets for National Rail, the DLR, and Oyster cards."
+    },
+    {
+      "index": 94,
+      "original": "These works he produced and published himself, whilst his much larger woodcuts were mostly commissioned work.",
+      "output": "He published these works himself, but others paid him to make his larger woodcuts."
+    },
+    {
+      "index": 95,
+      "original": "The historical method comprises the techniques and guidelines by which historians use primary sources and other evidence to research and then to write history.",
+      "output": "Simplified: The historical method is how historians use evidence and sources to study and write history."
+    },
+    {
+      "index": 96,
+      "original": "The sheer weight of the continental icecap sitting on top of Lake Vostok is believed to contribute to the high oxygen concentration.",
+      "output": "The heavy ice sheet on Lake Vostok likely causes its high oxygen levels."
+    },
+    {
+      "index": 97,
+      "original": "As of 2000, the population was 89,148.",
+      "output": "In 2000, the population was 89,148."
+    },
+    {
+      "index": 98,
+      "original": "Aliteracy (sometimes spelled alliteracy) is the state of being able to read but being uninterested in doing so.",
+      "output": "Aliteracy means being able to read but choosing not to."
+    },
+    {
+      "index": 99,
+      "original": "Mifepristone is a synthetic steroid compound used as a pharmaceutical.",
+      "output": "Mifepristone is a man-made drug."
+    }
+  ],
+  "few_shot_v1": [
+    {
+      "index": 0,
+      "original": "One side of the armed conflicts is composed mainly of the Sudanese military and the Janjaweed, a Sudanese militia group recruited mostly from the Afro-Arab Abbala tribes of the northern Rizeigat region in Sudan.",
+      "output": "The Sudanese military and a militia group called the Janjaweed are fighting on one side of the conflict. The Janjaweed are mostly recruited from the Abbala tribes of northern Sudan."
+    },
+    {
+      "index": 1,
+      "original": "Jeddah is the principal gateway to Mecca, Islam's holiest city, which able-bodied Muslims are required to visit at least once in their lifetime.",
+      "output": "Jeddah is the main gateway to Mecca, the holiest city in Islam. Able-bodied Muslims must visit Mecca at least once in their lives."
+    },
+    {
+      "index": 2,
+      "original": "The Great Dark Spot is thought to represent a hole in the methane cloud deck of Neptune.",
+      "output": "Scientists think the Great Dark Spot is a hole in Neptune's methane clouds."
+    },
+    {
+      "index": 3,
+      "original": "His next work, Saturday, follows an especially eventful day in the life of a successful neurosurgeon.",
+      "output": "His next book is called Saturday. It tells the story of an eventful day in the life of a successful neurosurgeon."
+    },
+    {
+      "index": 4,
+      "original": "The tarantula, the trickster character, spun a black cord and, attaching it to the ball, crawled away fast to the east, pulling on the cord with all his strength.",
+      "output": "The tarantula was a trickster. He spun a black cord and attached it to a ball. Then he crawled away fast to the east, pulling the cord with all his strength."
+    },
+    {
+      "index": 5,
+      "original": "There he died six weeks later, on 13 January 888.",
+      "output": "He died there six weeks later, on 13 January 888."
+    },
+    {
+      "index": 6,
+      "original": "They are culturally akin to the coastal peoples of Papua New Guinea.",
+      "output": "They share a culture with the coastal people of Papua New Guinea."
+    },
+    {
+      "index": 7,
+      "original": "Since 2000, the recipient of the Kate Greenaway Medal has also been presented with the Colin Mears Award to the value of £5000.",
+      "output": "Since 2000, the winner of the Kate Greenaway Medal has also received the Colin Mears Award. This award is worth £5000."
+    },
+    {
+      "index": 8,
+      "original": "Following the drummers are dancers, who often play the sogo (a tiny drum that makes almost no sound) and tend to have more elaborate — even acrobatic — choreography.",
+      "output": "The drummers go first, followed by dancers. These dancers often use a sogo, which is a tiny, quiet drum. Their movements are more complex and sometimes even acrobatic."
+    },
+    {
+      "index": 9,
+      "original": "The spacecraft consists of two main elements: the NASA Cassini orbiter, named after the Italian-French astronomer Giovanni Domenico Cassini, and the ESA Huygens probe, named after the Dutch astronomer, mathematician and physicist Christiaan Huygens.",
+      "output": "The spacecraft has two main parts. The first is the NASA Cassini orbiter, named after astronomer Giovanni Domenico Cassini. The second is the ESA Huygens probe, named after astronomer Christiaan Huygens."
+    },
+    {
+      "index": 10,
+      "original": "Alessandro (\"Sandro\") Mazzola (born 8 November 1942) is an Italian former football player.",
+      "output": "Sandro Mazzola was born on November 8, 1942. He is a former Italian football player."
+    },
+    {
+      "index": 11,
+      "original": "It was originally thought that the debris thrown up by the collision filled in the smaller craters.",
+      "output": "People once thought the collision debris filled in the smaller craters."
+    },
+    {
+      "index": 12,
+      "original": "Graham attended Wheaton College from 1939 to 1943, when he graduated with a BA in anthropology.",
+      "output": "Graham attended Wheaton College from 1939 to 1943. He graduated with a BA in anthropology."
+    },
+    {
+      "index": 13,
+      "original": "However, the BZÖ differs a bit in comparison to the Freedom Party, as is in favor of a referendum about the Lisbon Treaty but against an EU-Withdrawal.",
+      "output": "The BZÖ is a bit different from the Freedom Party. The BZÖ wants a referendum on the Lisbon Treaty, but it does not want to leave the EU."
+    },
+    {
+      "index": 14,
+      "original": "Many species had vanished by the end of the nineteenth century, with European settlement.",
+      "output": "Many species vanished by the end of the nineteenth century because of European settlement."
+    },
+    {
+      "index": 15,
+      "original": "In 1987 Wexler was inducted into the Rock and Roll Hall of Fame.",
+      "output": "In 1987, Wexler joined the Rock and Roll Hall of Fame."
+    },
+    {
+      "index": 16,
+      "original": "In its pure form, dextromethorphan occurs as a white powder.",
+      "output": "Dextromethorphan is a white powder in its pure form."
+    },
+    {
+      "index": 17,
+      "original": "Admission to Tsinghua is extremely competitive.",
+      "output": "It is very hard to get into Tsinghua."
+    },
+    {
+      "index": 18,
+      "original": "Today NRC is organised as an independent, private foundation.",
+      "output": "Today, NRC is an independent, private foundation."
+    },
+    {
+      "index": 19,
+      "original": "It is situated at the coast of the Baltic Sea, where it encloses the city of Stralsund.",
+      "output": "It is located on the Baltic Sea coast. It surrounds the city of Stralsund."
+    },
+    {
+      "index": 20,
+      "original": "He was also named 1982 \"Sportsman of the Year\" by Sports Illustrated.",
+      "output": "Sports Illustrated named him \"Sportsman of the Year\" in 1982."
+    },
+    {
+      "index": 21,
+      "original": "Fives is a British sport believed to derive from the same origins as many racquet sports.",
+      "output": "Fives is a British sport. It likely comes from the same origins as many other racquet sports."
+    },
+    {
+      "index": 22,
+      "original": "For example, King Bhumibol was born on Monday, so on his birthday throughout Thailand will be decorated with yellow color.",
+      "output": "King Bhumibol was born on a Monday. Because of this, Thailand is decorated with the color yellow on his birthday."
+    },
+    {
+      "index": 23,
+      "original": "Both names became defunct in 2007 when they were merged into The National Museum of Scotland.",
+      "output": "Both names became defunct in 2007. They were merged into The National Museum of Scotland."
+    },
+    {
+      "index": 24,
+      "original": "Nevertheless, Tagore emulated numerous styles, including craftwork from northern New Ireland, Haida carvings from the west coast of Canada (British Columbia), and woodcuts by Max Pechstein.",
+      "output": "Tagore copied many styles. These included craftwork from northern New Ireland, Haida carvings from coastal Canada, and woodcuts by Max Pechstein."
+    },
+    {
+      "index": 25,
+      "original": "On October 14, 1960, Presidential candidate John F. Kennedy proposed the concept of what became the Peace Corps on the steps of Michigan Union.",
+      "output": "On October 14, 1960, presidential candidate John F. Kennedy stood on the steps of the Michigan Union. There, he proposed the idea for what became the Peace Corps."
+    },
+    {
+      "index": 26,
+      "original": "She performed for President Reagan in 1988's Great Performances at the White House series, which aired on the Public Broadcasting Service.",
+      "output": "She performed for President Reagan in 1988 as part of the Great Performances at the White House series. It aired on the Public Broadcasting Service."
+    },
+    {
+      "index": 27,
+      "original": "Perry Saturn (with Terri) defeated Eddie Guerrero (with Chyna) to win the WWF European Championship (8:10) Saturn pinned Guerrero after a Diving elbow drop.",
+      "output": "Perry Saturn, accompanied by Terri, defeated Eddie Guerrero, accompanied by Chyna. Saturn won the WWF European Championship after hitting a diving elbow drop. The match lasted 8 minutes and 10 seconds."
+    },
+    {
+      "index": 28,
+      "original": "She remained in the United States until 1927 when she and her husband returned to France.",
+      "output": "She stayed in the United States until 1927. Then, she and her husband returned to France."
+    },
+    {
+      "index": 29,
+      "original": "Despina was discovered in late July, 1989 from the images taken by the Voyager 2 probe.",
+      "output": "The Voyager 2 probe took images in late July 1989. These images revealed Despina."
+    },
+    {
+      "index": 30,
+      "original": "The first Italian Grand Prix motor racing championship took place on 4 September 1921 at Brescia.",
+      "output": "The first Italian Grand Prix motor racing championship happened on 4 September 1921. It took place in Brescia."
+    },
+    {
+      "index": 31,
+      "original": "He also completed two collections of short stories entitled The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales.",
+      "output": "He also wrote two short story collections. They are titled The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales."
+    },
+    {
+      "index": 32,
+      "original": "At the Voyager 2 images Ophelia appears as an elongated object, the major axis pointing towards Uranus.",
+      "output": "In Voyager 2 images, Ophelia looks like an elongated object. Its longest side points toward Uranus."
+    },
+    {
+      "index": 33,
+      "original": "The British decided to eliminate him and take the land by force.",
+      "output": "The British decided to kill him and take the land by force."
+    },
+    {
+      "index": 34,
+      "original": "Some towns on the Eyre Highway in the south-east corner of Western Australia, between the South Australian border almost as far as Caiguna, do not follow official Western Australian time.",
+      "output": "Some towns on the Eyre Highway in south-east Western Australia do not follow official Western Australian time. This area stretches from the South Australian border almost to Caiguna."
+    },
+    {
+      "index": 35,
+      "original": "In architectural decoration Small pieces of colored and iridescent shell have been used to create mosaics and inlays, which have been used to decorate walls, furniture and boxes.",
+      "output": "Small pieces of colored and iridescent shell are used to create mosaics and inlays. These are used to decorate walls, furniture, and boxes."
+    },
+    {
+      "index": 36,
+      "original": "The other incorporated cities on the Palos Verdes Peninsula include Rancho Palos Verdes, Rolling Hills Estates and Rolling Hills.",
+      "output": "Other incorporated cities on the Palos Verdes Peninsula are Rancho Palos Verdes, Rolling Hills Estates, and Rolling Hills."
+    },
+    {
+      "index": 37,
+      "original": "Fearing that Drek will destroy the galaxy, Clank asks Ratchet to help him find the famous superhero Captain Qwark, in an effort to stop Drek.",
+      "output": "Drek wants to destroy the galaxy. Clank fears this, so he asks Ratchet to help him find Captain Qwark to stop Drek."
+    },
+    {
+      "index": 38,
+      "original": "It is not actually a true louse.",
+      "output": "It is not a real louse."
+    },
+    {
+      "index": 39,
+      "original": "He advocates applying a user-centered design process in product development cycles and also works towards popularizing interaction design as a mainstream discipline.",
+      "output": "He wants to use user-centered design when building products. He also works to make interaction design a popular field."
+    },
+    {
+      "index": 40,
+      "original": "It is theoretically possible that the other editors who may have reported you, and the administrator who blocked you, are part of a conspiracy against someone half a world away they've never met in person.",
+      "output": "It is theoretically possible that the editors who reported you and the administrator who blocked you are conspiring against someone they have never met."
+    },
+    {
+      "index": 41,
+      "original": "Working Group I: Assesses scientific aspects of the climate system and climate change.",
+      "output": "Working Group I assesses the science of the climate system and how the climate is changing."
+    },
+    {
+      "index": 42,
+      "original": "The island chain forms part of the Hebrides, separated from the Scottish mainland and from the Inner Hebrides by the stormy waters of the Minch, the Little Minch and the Sea of the Hebrides.",
+      "output": "This island chain is part of the Hebrides. It is separated from the Scottish mainland and the Inner Hebrides by stormy seas."
+    },
+    {
+      "index": 43,
+      "original": "Orton and his wife welcomed Alanna Marie Orton on July 12, 2008.",
+      "output": "Orton and his wife had a baby girl named Alanna Marie Orton on July 12, 2008."
+    },
+    {
+      "index": 44,
+      "original": "Formal minor planet designations are number-name combinations overseen by the Minor Planet Center, a branch of the IAU.",
+      "output": "The Minor Planet Center oversees formal minor planet designations. These are combinations of numbers and names. The center is a branch of the IAU."
+    },
+    {
+      "index": 45,
+      "original": "By early on September 30, wind shear began to dramatically increase and a weakening trend began.",
+      "output": "By early September 30, wind shear increased significantly. As a result, the storm began to weaken."
+    },
+    {
+      "index": 46,
+      "original": "Each entry has a datum (a nugget of data) which is a copy of the datum in some backing store.",
+      "output": "Each entry has a datum. This is a nugget of data that is a copy of data in a backing store."
+    },
+    {
+      "index": 47,
+      "original": "As a result, although many mosques will not enforce violations, both men and women when attending a mosque must adhere to these guidelines.",
+      "output": "Many mosques will not enforce these rules. However, both men and women must follow them when they visit."
+    },
+    {
+      "index": 48,
+      "original": "Mariel of Redwall is a fantasy novel by Brian Jacques, published in 1991.",
+      "output": "Brian Jacques wrote the fantasy novel Mariel of Redwall. It was published in 1991."
+    },
+    {
+      "index": 49,
+      "original": "Ryan Prosser (born 10 July, 1988) is a professional rugby union player for Bristol Rugby in the Guinness Premiership.",
+      "output": "Ryan Prosser was born on 10 July, 1988. He is a professional rugby union player for Bristol Rugby in the Guinness Premiership."
+    },
+    {
+      "index": 50,
+      "original": "Like previous assessment reports, it consists of four reports, three of them from its working groups.",
+      "output": "This report is like the previous ones. It consists of four parts, and three of them are from working groups."
+    },
+    {
+      "index": 51,
+      "original": "Their granddaughter Hélène Langevin-Joliot is a professor of nuclear physics at the University of Paris, and their grandson Pierre Joliot, who was named after Pierre Curie, is a noted biochemist.",
+      "output": "Their granddaughter, Hélène Langevin-Joliot, is a nuclear physics professor at the University of Paris. Their grandson, Pierre Joliot, was named after Pierre Curie and is a noted biochemist."
+    },
+    {
+      "index": 52,
+      "original": "This stamp remained the standard letter stamp for the remainder of Victoria's reign, and vast quantities were printed.",
+      "output": "This stamp remained the standard letter stamp for the rest of Victoria's reign. Many of them were printed."
+    },
+    {
+      "index": 53,
+      "original": "The International Fight League was an American mixed martial arts (MMA) promotion billed as the world's first MMA league.",
+      "output": "The International Fight League was an American MMA promotion. It was the world's first MMA league."
+    },
+    {
+      "index": 54,
+      "original": "Giardia lamblia (synonymous with Lamblia intestinalis and Giardia duodenalis) is a flagellated protozoan parasite that colonises and reproduces in the small intestine, causing giardiasis.",
+      "output": "Giardia lamblia is a parasite. It lives and reproduces in the small intestine, which causes an illness called giardiasis."
+    },
+    {
+      "index": 55,
+      "original": "Aside from this, Cameron has often worked in Christian-themed productions, among them the post-Rapture films Left Behind: The Movie, Left Behind II: Tribulation Force, and Left Behind: World at War, in which he plays Cameron \"Buck\" Williams.",
+      "output": "Cameron has often worked in Christian-themed productions. These include the \"Left Behind\" films, where he plays the character \"Buck\" Williams."
+    },
+    {
+      "index": 56,
+      "original": "This was the area east of the mouth of the Vistula River, later sometimes called \"Prussia proper\".",
+      "output": "This area was east of the Vistula River mouth. Later, people sometimes called it \"Prussia proper.\""
+    },
+    {
+      "index": 57,
+      "original": "After graduation he returned to Yerevan to teach at the local Conservatory and later he was appointed artistic director of the Armenian Philarmonic Orchestra.",
+      "output": "After graduation, he returned to Yerevan to teach at the local Conservatory. Later, he became the artistic director of the Armenian Philharmonic Orchestra."
+    },
+    {
+      "index": 58,
+      "original": "The story of Christmas is based on the biblical accounts given in the Gospel of Matthew, namely - and the Gospel of Luke, specifically -.",
+      "output": "The story of Christmas comes from the Bible. It is found in the Gospels of Matthew and Luke."
+    },
+    {
+      "index": 59,
+      "original": "Weelkes was later to find himself in trouble with the Chichester Cathedral authorities for his heavy drinking and immoderate behaviour.",
+      "output": "Weelkes often drank too much and behaved badly. Because of this, the Chichester Cathedral authorities got into trouble with him."
+    },
+    {
+      "index": 60,
+      "original": "So far the 'celebrity' episodes have included Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady and Lee Ryan.",
+      "output": "The 'celebrity' episodes have featured many people so far. These include Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady, and Lee Ryan."
+    },
+    {
+      "index": 61,
+      "original": "It was discovered by Stephen P. Synnott in images from the Voyager 1 space probe taken on March 5, 1979 while orbiting around Jupiter.",
+      "output": "Stephen P. Synnott discovered it on March 5, 1979. He found it in images from the Voyager 1 space probe while it orbited Jupiter."
+    },
+    {
+      "index": 62,
+      "original": "Gomaespuma was a Spanish radio show, hosted by Juan Luis Cano and Guillermo Fesser.",
+      "output": "Juan Luis Cano and Guillermo Fesser hosted a Spanish radio show called Gomaespuma."
+    },
+    {
+      "index": 63,
+      "original": "On 16 June 2009, the official release date of The Resistance was announced on the band's website.",
+      "output": "On 16 June 2009, the band announced the release date of The Resistance on their website."
+    },
+    {
+      "index": 64,
+      "original": "He is also a member of another Jungiery boyband 183 Club.",
+      "output": "He is also a member of another boyband called 183 Club."
+    },
+    {
+      "index": 65,
+      "original": "The Apostolic Tradition, attributed to the theologian Hippolytus, attests the singing of Hallel psalms with Alleluia as the refrain in early Christian agape feasts.",
+      "output": "The theologian Hippolytus wrote the Apostolic Tradition. It says that early Christians sang Hallel psalms with \"Alleluia\" as a refrain during their agape feasts."
+    },
+    {
+      "index": 66,
+      "original": "In return, Rollo swore fealty to Charles, converted to Christianity, and undertook to defend the northern region of France against the incursions of other Viking groups.",
+      "output": "In return, Rollo swore loyalty to Charles and became a Christian. He also promised to defend northern France against other Vikings."
+    },
+    {
+      "index": 67,
+      "original": "It is derived from Voice of America (VoA) Special English.",
+      "output": "It comes from Voice of America (VoA) Special English."
+    },
+    {
+      "index": 68,
+      "original": "Disney received a full-size Oscar statuette and seven miniature ones, presented to him by 10-year-old child actress Shirley Temple.",
+      "output": "Shirley Temple, a 10-year-old actress, gave Disney one full-size Oscar and seven miniature ones."
+    },
+    {
+      "index": 69,
+      "original": "It was the first asteroid to be discovered by a spacecraft.",
+      "output": "A spacecraft discovered this asteroid. It was the first one found that way."
+    },
+    {
+      "index": 70,
+      "original": "Hinterrhein is an administrative district in the canton of Graubünden, Switzerland.",
+      "output": "Hinterrhein is a district in the canton of Graubünden, Switzerland."
+    },
+    {
+      "index": 71,
+      "original": "It continues as the Bohemian Switzerland in the Czech Republic.",
+      "output": "It is located in the Bohemian Switzerland region of the Czech Republic."
+    },
+    {
+      "index": 72,
+      "original": "This leads to consumer confusion when 220 (1,048,576) bytes is referenced as 1 MB (megabyte) instead of 1 MiB.",
+      "output": "People get confused when 1,048,576 bytes is called 1 MB instead of 1 MiB."
+    },
+    {
+      "index": 73,
+      "original": "The incident has been the subject of numerous reports as to ethics in scholarship.",
+      "output": "Many reports have discussed the ethics of this incident."
+    },
+    {
+      "index": 74,
+      "original": "They are castrated so that the animal may be more docile or may put on weight more quickly.",
+      "output": "They castrate the animals so they become calmer or gain weight faster."
+    },
+    {
+      "index": 75,
+      "original": "Seventh sons have strong \"knacks\" (specific magical abilities), and seventh sons of seventh sons are both extraordinarily rare and powerful.",
+      "output": "Seventh sons have \"knacks,\" which are specific magical abilities. Seventh sons of seventh sons are rare and very powerful."
+    },
+    {
+      "index": 76,
+      "original": "Benchmarking conducted by PassMark Software highlights the 2009 version's 52 second install time, 32 second scan time, and 7 MB memory utilization.",
+      "output": "PassMark Software tested the 2009 version. It installed in 52 seconds, scanned in 32 seconds, and used 7 MB of memory."
+    },
+    {
+      "index": 77,
+      "original": "Volterra is a town in the Tuscany region of Italy.",
+      "output": "Volterra is a town in Italy's Tuscany region."
+    },
+    {
+      "index": 78,
+      "original": "Historically, the sensations of itch and pain have not been considered to be independent of each other until recently, where it was found that itch has several features in common with pain, but exhibits notable differences.",
+      "output": "For a long time, people thought itch and pain were the same. Recently, scientists found that they have some similarities, but they are also quite different."
+    },
+    {
+      "index": 79,
+      "original": "The tongue is sticky because of the presence of glycoprotein-rich mucous, which both lubricates movement in and out of the snout and helps to catch ants and termites, which adhere to it.",
+      "output": "The tongue is sticky because of glycoprotein-rich mucous. This mucous helps the tongue move in and out of the snout. It also helps catch ants and termites by making them stick to it."
+    },
+    {
+      "index": 80,
+      "original": "The same tram had derailed on 30 May 2006 at Starr Gate loop during previous trials.",
+      "output": "The same tram derailed at Starr Gate loop on 30 May 2006 during previous trials."
+    },
+    {
+      "index": 81,
+      "original": "There are statues of Sir Alf Ramsey and Sir Bobby Robson, both former Ipswich Town and England managers, outside the ground.",
+      "output": "Statues of Sir Alf Ramsey and Sir Bobby Robson stand outside the ground. Both men were managers for Ipswich Town and England."
+    },
+    {
+      "index": 82,
+      "original": "Take the square root of the variance.",
+      "output": "Find the square root of the variance."
+    },
+    {
+      "index": 83,
+      "original": "Volunteers provided food, blankets, water, children's toys, massages, and a live rock band performance for those at the stadium.",
+      "output": "Volunteers gave food, blankets, water, toys, and massages to the people at the stadium. There was also a live rock band."
+    },
+    {
+      "index": 84,
+      "original": "Vouvray-sur-Huisne is a commune in the Sarthe department in the region of Pays-de-la-Loire in northwestern France.",
+      "output": "Vouvray-sur-Huisne is a commune. It is located in the Sarthe department in northwestern France."
+    },
+    {
+      "index": 85,
+      "original": "If there are no strong land use controls, buildings are built along a bypass, converting it into an ordinary town road, and the bypass may eventually become as congested as the local streets it was intended to avoid.",
+      "output": "Without strong land use controls, buildings are built along a bypass. This turns it into an ordinary town road. Eventually, the bypass becomes as congested as the streets it was meant to avoid."
+    },
+    {
+      "index": 86,
+      "original": "It is also a starting point for people wanting to explore Cooktown, Cape York Peninsula, and the Atherton Tableland.",
+      "output": "It is also a starting point for people who want to explore Cooktown, Cape York Peninsula, and the Atherton Tableland."
+    },
+    {
+      "index": 87,
+      "original": "Bruises often induce pain but are not normally dangerous.",
+      "output": "Bruises often hurt, but they are usually not dangerous."
+    },
+    {
+      "index": 88,
+      "original": "None of the authors, contributors, sponsors, administrators, vandals, or anyone else connected with Wikipedia, in any way whatsoever, can be responsible for your use of the information contained in or linked from these web pages.",
+      "output": "No one connected to Wikipedia is responsible for how you use the information on this site."
+    },
+    {
+      "index": 89,
+      "original": "George Frideric Handel also served as Kapellmeister for George, Elector of Hanover (who eventually became George I of Great Britain).",
+      "output": "George Frideric Handel served as Kapellmeister for George, the Elector of Hanover. This George eventually became George I of Great Britain."
+    },
+    {
+      "index": 90,
+      "original": "Their eyes are quite small, and their visual acuity is poor.",
+      "output": "Their eyes are quite small, and they cannot see very well."
+    },
+    {
+      "index": 91,
+      "original": "They are rivaled as biological materials in toughness only by chitin.",
+      "output": "Only chitin is as tough as these biological materials."
+    },
+    {
+      "index": 92,
+      "original": "Oregano is an indispensable ingredient in Greek cuisine.",
+      "output": "Oregano is a key ingredient in Greek food."
+    },
+    {
+      "index": 93,
+      "original": "Tickets can be retailed for National Rail services, the Docklands Light Railway and on Oyster card.",
+      "output": "You can buy tickets for National Rail services, the Docklands Light Railway, and Oyster cards."
+    },
+    {
+      "index": 94,
+      "original": "These works he produced and published himself, whilst his much larger woodcuts were mostly commissioned work.",
+      "output": "He produced and published these works himself. However, most of his larger woodcuts were commissioned by others."
+    },
+    {
+      "index": 95,
+      "original": "The historical method comprises the techniques and guidelines by which historians use primary sources and other evidence to research and then to write history.",
+      "output": "Historians use techniques and guidelines to research and write history. They base their work on primary sources and other evidence."
+    },
+    {
+      "index": 96,
+      "original": "The sheer weight of the continental icecap sitting on top of Lake Vostok is believed to contribute to the high oxygen concentration.",
+      "output": "A heavy icecap sits on top of Lake Vostok. Scientists believe this is why the water has high oxygen levels."
+    },
+    {
+      "index": 97,
+      "original": "As of 2000, the population was 89,148.",
+      "output": "In 2000, the population was 89,148."
+    },
+    {
+      "index": 98,
+      "original": "Aliteracy (sometimes spelled alliteracy) is the state of being able to read but being uninterested in doing so.",
+      "output": "Some people can read, but they have no interest in doing so. This is called aliteracy."
+    },
+    {
+      "index": 99,
+      "original": "Mifepristone is a synthetic steroid compound used as a pharmaceutical.",
+      "output": "Mifepristone is a synthetic steroid. It is used as a medicine."
+    }
+  ],
+  "few_shot_v2": [
+    {
+      "index": 0,
+      "original": "One side of the armed conflicts is composed mainly of the Sudanese military and the Janjaweed, a Sudanese militia group recruited mostly from the Afro-Arab Abbala tribes of the northern Rizeigat region in Sudan.",
+      "output": "Your simplified version: The Sudanese military and a militia called the Janjaweed are fighting in this conflict. The Janjaweed members are mostly from the Abbala tribes in northern Sudan."
+    },
+    {
+      "index": 1,
+      "original": "Jeddah is the principal gateway to Mecca, Islam's holiest city, which able-bodied Muslims are required to visit at least once in their lifetime.",
+      "output": "Simplified: Jeddah is the main entry point to Mecca. Mecca is the holiest city in Islam. Healthy Muslims must visit it at least once in their lives."
+    },
+    {
+      "index": 2,
+      "original": "The Great Dark Spot is thought to represent a hole in the methane cloud deck of Neptune.",
+      "output": "Simplified: Scientists think the Great Dark Spot is a hole in Neptune’s methane clouds."
+    },
+    {
+      "index": 3,
+      "original": "His next work, Saturday, follows an especially eventful day in the life of a successful neurosurgeon.",
+      "output": "Simplified: He wrote a book called \"Saturday.\" It is about one very busy day in the life of a successful brain surgeon."
+    },
+    {
+      "index": 4,
+      "original": "The tarantula, the trickster character, spun a black cord and, attaching it to the ball, crawled away fast to the east, pulling on the cord with all his strength.",
+      "output": "Your simplified version: The tarantula was a trickster. He spun a black cord and attached it to a ball. He pulled the cord with all his strength and crawled away quickly to the east."
+    },
+    {
+      "index": 5,
+      "original": "There he died six weeks later, on 13 January 888.",
+      "output": "Your simplified version: He died there six weeks later. This was on 13 January 888."
+    },
+    {
+      "index": 6,
+      "original": "They are culturally akin to the coastal peoples of Papua New Guinea.",
+      "output": "Simplified: They are similar to the people who live on the coast of Papua New Guinea."
+    },
+    {
+      "index": 7,
+      "original": "Since 2000, the recipient of the Kate Greenaway Medal has also been presented with the Colin Mears Award to the value of £5000.",
+      "output": "Your simplified version: Since 2000, the winner of the Kate Greenaway Medal also receives the Colin Mears Award. This award is worth £5000."
+    },
+    {
+      "index": 8,
+      "original": "Following the drummers are dancers, who often play the sogo (a tiny drum that makes almost no sound) and tend to have more elaborate — even acrobatic — choreography.",
+      "output": "Your simplified version: The dancers follow the drummers. The dancers use a small drum called a sogo, which is almost silent. Their dance moves are complex and include acrobatics."
+    },
+    {
+      "index": 9,
+      "original": "The spacecraft consists of two main elements: the NASA Cassini orbiter, named after the Italian-French astronomer Giovanni Domenico Cassini, and the ESA Huygens probe, named after the Dutch astronomer, mathematician and physicist Christiaan Huygens.",
+      "output": "Simplified: The spacecraft has two main parts. One is the NASA Cassini orbiter, named after the astronomer Giovanni Domenico Cassini. The other is the ESA Huygens probe, named after the scientist Christiaan Huygens."
+    },
+    {
+      "index": 10,
+      "original": "Alessandro (\"Sandro\") Mazzola (born 8 November 1942) is an Italian former football player.",
+      "output": "Simplified: Alessandro \"Sandro\" Mazzola was born on November 8, 1942. He is a retired Italian football player."
+    },
+    {
+      "index": 11,
+      "original": "It was originally thought that the debris thrown up by the collision filled in the smaller craters.",
+      "output": "Simplified: People first thought that debris from the crash filled the smaller craters."
+    },
+    {
+      "index": 12,
+      "original": "Graham attended Wheaton College from 1939 to 1943, when he graduated with a BA in anthropology.",
+      "output": "Simplified: Graham attended Wheaton College from 1939 to 1943. He graduated with a BA in anthropology."
+    },
+    {
+      "index": 13,
+      "original": "However, the BZÖ differs a bit in comparison to the Freedom Party, as is in favor of a referendum about the Lisbon Treaty but against an EU-Withdrawal.",
+      "output": "Your simplified version: The BZÖ is a bit different from the Freedom Party. The BZÖ wants a vote on the Lisbon Treaty, but it does not want to leave the EU."
+    },
+    {
+      "index": 14,
+      "original": "Many species had vanished by the end of the nineteenth century, with European settlement.",
+      "output": "Simplified: Many species disappeared by the end of the 1800s. This happened because of European settlement."
+    },
+    {
+      "index": 15,
+      "original": "In 1987 Wexler was inducted into the Rock and Roll Hall of Fame.",
+      "output": "Simplified: In 1987, Wexler joined the Rock and Roll Hall of Fame."
+    },
+    {
+      "index": 16,
+      "original": "In its pure form, dextromethorphan occurs as a white powder.",
+      "output": "Simplified: Dextromethorphan is a white powder in its pure form."
+    },
+    {
+      "index": 17,
+      "original": "Admission to Tsinghua is extremely competitive.",
+      "output": "Simplified: Getting into Tsinghua is very hard."
+    },
+    {
+      "index": 18,
+      "original": "Today NRC is organised as an independent, private foundation.",
+      "output": "Your simplified version: Today, NRC is an independent, private foundation."
+    },
+    {
+      "index": 19,
+      "original": "It is situated at the coast of the Baltic Sea, where it encloses the city of Stralsund.",
+      "output": "Your simplified version: It is on the Baltic Sea coast. It surrounds the city of Stralsund."
+    },
+    {
+      "index": 20,
+      "original": "He was also named 1982 \"Sportsman of the Year\" by Sports Illustrated.",
+      "output": "Simplified: Sports Illustrated named him \"Sportsman of the Year\" in 1982."
+    },
+    {
+      "index": 21,
+      "original": "Fives is a British sport believed to derive from the same origins as many racquet sports.",
+      "output": "Simplified: Fives is a British sport. It likely started the same way as many other racquet sports."
+    },
+    {
+      "index": 22,
+      "original": "For example, King Bhumibol was born on Monday, so on his birthday throughout Thailand will be decorated with yellow color.",
+      "output": "Simplified: King Bhumibol was born on a Monday. Because of this, people in Thailand decorate with the color yellow on his birthday."
+    },
+    {
+      "index": 23,
+      "original": "Both names became defunct in 2007 when they were merged into The National Museum of Scotland.",
+      "output": "Simplified: Both names stopped being used in 2007. They were joined together to become The National Museum of Scotland."
+    },
+    {
+      "index": 24,
+      "original": "Nevertheless, Tagore emulated numerous styles, including craftwork from northern New Ireland, Haida carvings from the west coast of Canada (British Columbia), and woodcuts by Max Pechstein.",
+      "output": "Your simplified version: Tagore copied many different styles. These included crafts from New Ireland, Haida carvings from Canada, and woodcuts by Max Pechstein."
+    },
+    {
+      "index": 25,
+      "original": "On October 14, 1960, Presidential candidate John F. Kennedy proposed the concept of what became the Peace Corps on the steps of Michigan Union.",
+      "output": "Simplified: On October 14, 1960, John F. Kennedy was running for President. He stood on the steps of the Michigan Union and proposed the idea for the Peace Corps."
+    },
+    {
+      "index": 26,
+      "original": "She performed for President Reagan in 1988's Great Performances at the White House series, which aired on the Public Broadcasting Service.",
+      "output": "Simplified: She performed for President Reagan in 1988. The show was part of \"Great Performances at the White House\" and aired on PBS."
+    },
+    {
+      "index": 27,
+      "original": "Perry Saturn (with Terri) defeated Eddie Guerrero (with Chyna) to win the WWF European Championship (8:10) Saturn pinned Guerrero after a Diving elbow drop.",
+      "output": "Your simplified version: Perry Saturn was with Terri, and Eddie Guerrero was with Chyna. Perry Saturn beat Eddie Guerrero to win the WWF European Championship. The match lasted 8 minutes and 10 seconds. Saturn won by jumping off the top rope and pinning Guerrero."
+    },
+    {
+      "index": 28,
+      "original": "She remained in the United States until 1927 when she and her husband returned to France.",
+      "output": "Simplified: She stayed in the United States until 1927. Then, she and her husband moved back to France."
+    },
+    {
+      "index": 29,
+      "original": "Despina was discovered in late July, 1989 from the images taken by the Voyager 2 probe.",
+      "output": "Your simplified version: The Voyager 2 probe took pictures in late July 1989. These pictures helped people discover Despina."
+    },
+    {
+      "index": 30,
+      "original": "The first Italian Grand Prix motor racing championship took place on 4 September 1921 at Brescia.",
+      "output": "Simplified: The first Italian Grand Prix took place on 4 September 1921. It was held in Brescia."
+    },
+    {
+      "index": 31,
+      "original": "He also completed two collections of short stories entitled The Ribbajack & Other Curious Yarns and Seven Strange and Ghostly Tales.",
+      "output": "Your simplified version: He also wrote two short story collections. They are called \"The Ribbajack & Other Curious Yarns\" and \"Seven Strange and Ghostly Tales.\""
+    },
+    {
+      "index": 32,
+      "original": "At the Voyager 2 images Ophelia appears as an elongated object, the major axis pointing towards Uranus.",
+      "output": "Simplified: Voyager 2 took pictures of Ophelia. It looks like a long shape. Its longest side points toward Uranus."
+    },
+    {
+      "index": 33,
+      "original": "The British decided to eliminate him and take the land by force.",
+      "output": "Your simplified version: The British decided to kill him and take the land by force."
+    },
+    {
+      "index": 34,
+      "original": "Some towns on the Eyre Highway in the south-east corner of Western Australia, between the South Australian border almost as far as Caiguna, do not follow official Western Australian time.",
+      "output": "Your simplified version: Some towns on the Eyre Highway in south-east Western Australia do not follow official state time. This area stretches from the South Australian border to near Caiguna."
+    },
+    {
+      "index": 35,
+      "original": "In architectural decoration Small pieces of colored and iridescent shell have been used to create mosaics and inlays, which have been used to decorate walls, furniture and boxes.",
+      "output": "Your simplified version: People use small, shiny, and colorful shells to make mosaics and inlays. These are used to decorate walls, furniture, and boxes."
+    },
+    {
+      "index": 36,
+      "original": "The other incorporated cities on the Palos Verdes Peninsula include Rancho Palos Verdes, Rolling Hills Estates and Rolling Hills.",
+      "output": "Simplified: Other cities on the Palos Verdes Peninsula are Rancho Palos Verdes, Rolling Hills Estates, and Rolling Hills."
+    },
+    {
+      "index": 37,
+      "original": "Fearing that Drek will destroy the galaxy, Clank asks Ratchet to help him find the famous superhero Captain Qwark, in an effort to stop Drek.",
+      "output": "Simplified: Clank is afraid that Drek will destroy the galaxy. Clank asks Ratchet to help him find the superhero Captain Qwark to stop Drek."
+    },
+    {
+      "index": 38,
+      "original": "It is not actually a true louse.",
+      "output": "Simplified: It is not a real louse."
+    },
+    {
+      "index": 39,
+      "original": "He advocates applying a user-centered design process in product development cycles and also works towards popularizing interaction design as a mainstream discipline.",
+      "output": "Your simplified version: He suggests using a user-centered design process when making products. He also works to make interaction design a popular field."
+    },
+    {
+      "index": 40,
+      "original": "It is theoretically possible that the other editors who may have reported you, and the administrator who blocked you, are part of a conspiracy against someone half a world away they've never met in person.",
+      "output": "Your simplified version: It is possible that the other editors and the administrator are working together against you. They are targeting someone they have never met who lives far away."
+    },
+    {
+      "index": 41,
+      "original": "Working Group I: Assesses scientific aspects of the climate system and climate change.",
+      "output": "Simplified: Working Group I studies how the climate works and how it is changing."
+    },
+    {
+      "index": 42,
+      "original": "The island chain forms part of the Hebrides, separated from the Scottish mainland and from the Inner Hebrides by the stormy waters of the Minch, the Little Minch and the Sea of the Hebrides.",
+      "output": "Simplified: These islands are part of the Hebrides. They are separated from the Scottish mainland and the Inner Hebrides by stormy seas."
+    },
+    {
+      "index": 43,
+      "original": "Orton and his wife welcomed Alanna Marie Orton on July 12, 2008.",
+      "output": "Your simplified version: Orton and his wife had a baby named Alanna Marie Orton. She was born on July 12, 2008."
+    },
+    {
+      "index": 44,
+      "original": "Formal minor planet designations are number-name combinations overseen by the Minor Planet Center, a branch of the IAU.",
+      "output": "Simplified: The Minor Planet Center oversees formal names for minor planets. This center is a branch of the IAU, and these names include both a number and a word."
+    },
+    {
+      "index": 45,
+      "original": "By early on September 30, wind shear began to dramatically increase and a weakening trend began.",
+      "output": "Your simplified version: By early on September 30, the wind shear increased quickly. The storm began to get weaker."
+    },
+    {
+      "index": 46,
+      "original": "Each entry has a datum (a nugget of data) which is a copy of the datum in some backing store.",
+      "output": "Simplified: Each entry has a piece of data. This data is a copy of what is stored elsewhere."
+    },
+    {
+      "index": 47,
+      "original": "As a result, although many mosques will not enforce violations, both men and women when attending a mosque must adhere to these guidelines.",
+      "output": "Your simplified version: Many mosques will not punish people who break the rules. However, both men and women must still follow these guidelines when visiting."
+    },
+    {
+      "index": 48,
+      "original": "Mariel of Redwall is a fantasy novel by Brian Jacques, published in 1991.",
+      "output": "Your simplified version: Brian Jacques wrote the fantasy novel *Mariel of Redwall*. It was published in 1991."
+    },
+    {
+      "index": 49,
+      "original": "Ryan Prosser (born 10 July, 1988) is a professional rugby union player for Bristol Rugby in the Guinness Premiership.",
+      "output": "Your simplified version: Ryan Prosser was born on July 10, 1988. He is a professional rugby player for the Bristol Rugby team."
+    },
+    {
+      "index": 50,
+      "original": "Like previous assessment reports, it consists of four reports, three of them from its working groups.",
+      "output": "Simplified: This assessment has four reports. Three of them come from working groups."
+    },
+    {
+      "index": 51,
+      "original": "Their granddaughter Hélène Langevin-Joliot is a professor of nuclear physics at the University of Paris, and their grandson Pierre Joliot, who was named after Pierre Curie, is a noted biochemist.",
+      "output": "Simplified: Their granddaughter, Hélène Langevin-Joliot, is a nuclear physics professor at the University of Paris. Their grandson, Pierre Joliot, was named after Pierre Curie and is a famous biochemist."
+    },
+    {
+      "index": 52,
+      "original": "This stamp remained the standard letter stamp for the remainder of Victoria's reign, and vast quantities were printed.",
+      "output": "Simplified: This stamp was used for all letters for the rest of Queen Victoria's reign. A huge number of them were printed."
+    },
+    {
+      "index": 53,
+      "original": "The International Fight League was an American mixed martial arts (MMA) promotion billed as the world's first MMA league.",
+      "output": "Your simplified version: The International Fight League was an American MMA organization. It was the world's first MMA league."
+    },
+    {
+      "index": 54,
+      "original": "Giardia lamblia (synonymous with Lamblia intestinalis and Giardia duodenalis) is a flagellated protozoan parasite that colonises and reproduces in the small intestine, causing giardiasis.",
+      "output": "Your simplified version: Giardia lamblia is a tiny parasite. It lives and multiplies in the small intestine, which causes an illness called giardiasis."
+    },
+    {
+      "index": 55,
+      "original": "Aside from this, Cameron has often worked in Christian-themed productions, among them the post-Rapture films Left Behind: The Movie, Left Behind II: Tribulation Force, and Left Behind: World at War, in which he plays Cameron \"Buck\" Williams.",
+      "output": "Simplified: Cameron has often worked in Christian-themed movies. These include the \"Left Behind\" film series. In these movies, he plays a character named Cameron \"Buck\" Williams."
+    },
+    {
+      "index": 56,
+      "original": "This was the area east of the mouth of the Vistula River, later sometimes called \"Prussia proper\".",
+      "output": "Simplified: This area was east of the Vistula River's mouth. People later called it \"Prussia proper.\""
+    },
+    {
+      "index": 57,
+      "original": "After graduation he returned to Yerevan to teach at the local Conservatory and later he was appointed artistic director of the Armenian Philarmonic Orchestra.",
+      "output": "Simplified: After graduation, he returned to Yerevan to teach at the local Conservatory. Later, he became the artistic director of the Armenian Philharmonic Orchestra."
+    },
+    {
+      "index": 58,
+      "original": "The story of Christmas is based on the biblical accounts given in the Gospel of Matthew, namely - and the Gospel of Luke, specifically -.",
+      "output": "Simplified: The story of Christmas comes from the Bible. It is found in the books of Matthew and Luke."
+    },
+    {
+      "index": 59,
+      "original": "Weelkes was later to find himself in trouble with the Chichester Cathedral authorities for his heavy drinking and immoderate behaviour.",
+      "output": "Simplified: Weelkes drank too much and behaved badly. Because of this, he got in trouble with the leaders of Chichester Cathedral."
+    },
+    {
+      "index": 60,
+      "original": "So far the 'celebrity' episodes have included Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady and Lee Ryan.",
+      "output": "Your simplified version: So far, many celebrities have been on the show. These include Vic Reeves, Nancy Sorrell, Gaby Roslin, Scott Mills, Mark Chapman, Simon Gregson, Sue Cleaver, Carol Thatcher, Paul O'Grady, and Lee Ryan."
+    },
+    {
+      "index": 61,
+      "original": "It was discovered by Stephen P. Synnott in images from the Voyager 1 space probe taken on March 5, 1979 while orbiting around Jupiter.",
+      "output": "Simplified: Stephen P. Synnott discovered it on March 5, 1979. He saw it in images from the Voyager 1 space probe while it was orbiting Jupiter."
+    },
+    {
+      "index": 62,
+      "original": "Gomaespuma was a Spanish radio show, hosted by Juan Luis Cano and Guillermo Fesser.",
+      "output": "Your simplified version: Gomaespuma was a Spanish radio show. It was hosted by Juan Luis Cano and Guillermo Fesser."
+    },
+    {
+      "index": 63,
+      "original": "On 16 June 2009, the official release date of The Resistance was announced on the band's website.",
+      "output": "Simplified: On 16 June 2009, the band announced the release date of The Resistance on their website."
+    },
+    {
+      "index": 64,
+      "original": "He is also a member of another Jungiery boyband 183 Club.",
+      "output": "Simplified: He is also in another boyband called 183 Club."
+    },
+    {
+      "index": 65,
+      "original": "The Apostolic Tradition, attributed to the theologian Hippolytus, attests the singing of Hallel psalms with Alleluia as the refrain in early Christian agape feasts.",
+      "output": "Your simplified version: A theologian named Hippolytus wrote about early Christian meals called agape feasts. He said that people sang Hallel psalms during these meals and used \"Alleluia\" as a repeated chorus."
+    },
+    {
+      "index": 66,
+      "original": "In return, Rollo swore fealty to Charles, converted to Christianity, and undertook to defend the northern region of France against the incursions of other Viking groups.",
+      "output": "Your simplified version: In return, Rollo promised loyalty to Charles and became a Christian. He also agreed to protect northern France from other Viking attacks."
+    },
+    {
+      "index": 67,
+      "original": "It is derived from Voice of America (VoA) Special English.",
+      "output": "Your simplified version: It comes from Voice of America (VoA) Special English."
+    },
+    {
+      "index": 68,
+      "original": "Disney received a full-size Oscar statuette and seven miniature ones, presented to him by 10-year-old child actress Shirley Temple.",
+      "output": "Simplified: Shirley Temple was a 10-year-old actress. She gave Disney one full-size Oscar and seven miniature ones."
+    },
+    {
+      "index": 69,
+      "original": "It was the first asteroid to be discovered by a spacecraft.",
+      "output": "Your simplified version: A spacecraft discovered this asteroid. It was the first one found that way."
+    },
+    {
+      "index": 70,
+      "original": "Hinterrhein is an administrative district in the canton of Graubünden, Switzerland.",
+      "output": "Simplified: Hinterrhein is a district in the canton of Graubünden, Switzerland."
+    },
+    {
+      "index": 71,
+      "original": "It continues as the Bohemian Switzerland in the Czech Republic.",
+      "output": "Your simplified version: It is now known as Bohemian Switzerland. It is located in the Czech Republic."
+    },
+    {
+      "index": 72,
+      "original": "This leads to consumer confusion when 220 (1,048,576) bytes is referenced as 1 MB (megabyte) instead of 1 MiB.",
+      "output": "Your simplified version: People get confused when 1,048,576 bytes is called 1 MB instead of 1 MiB."
+    },
+    {
+      "index": 73,
+      "original": "The incident has been the subject of numerous reports as to ethics in scholarship.",
+      "output": "Your simplified version: Many people have written reports about this incident. They are questioning if the research was honest."
+    },
+    {
+      "index": 74,
+      "original": "They are castrated so that the animal may be more docile or may put on weight more quickly.",
+      "output": "Your simplified version: They are castrated to make the animal calmer or help it gain weight faster."
+    },
+    {
+      "index": 75,
+      "original": "Seventh sons have strong \"knacks\" (specific magical abilities), and seventh sons of seventh sons are both extraordinarily rare and powerful.",
+      "output": "Simplified: Seventh sons have special magical powers called \"knacks.\" Seventh sons of seventh sons are very rare and have even more power."
+    },
+    {
+      "index": 76,
+      "original": "Benchmarking conducted by PassMark Software highlights the 2009 version's 52 second install time, 32 second scan time, and 7 MB memory utilization.",
+      "output": "Simplified: PassMark Software tested the 2009 version. It took 52 seconds to install and 32 seconds to scan. It also used 7 MB of memory."
+    },
+    {
+      "index": 77,
+      "original": "Volterra is a town in the Tuscany region of Italy.",
+      "output": "Simplified: Volterra is a town. It is in the Tuscany region of Italy."
+    },
+    {
+      "index": 78,
+      "original": "Historically, the sensations of itch and pain have not been considered to be independent of each other until recently, where it was found that itch has several features in common with pain, but exhibits notable differences.",
+      "output": "Your simplified version: For a long time, people thought itch and pain were the same. Recently, researchers found that while they share some similarities, they are actually different."
+    },
+    {
+      "index": 79,
+      "original": "The tongue is sticky because of the presence of glycoprotein-rich mucous, which both lubricates movement in and out of the snout and helps to catch ants and termites, which adhere to it.",
+      "output": "Your simplified version: The tongue is sticky because it is covered in mucus. This mucus helps the tongue move in and out of the snout. It also helps the tongue catch ants and termites because they stick to it."
+    },
+    {
+      "index": 80,
+      "original": "The same tram had derailed on 30 May 2006 at Starr Gate loop during previous trials.",
+      "output": "Your simplified version: The same tram derailed at the Starr Gate loop on 30 May 2006. This happened during earlier tests."
+    },
+    {
+      "index": 81,
+      "original": "There are statues of Sir Alf Ramsey and Sir Bobby Robson, both former Ipswich Town and England managers, outside the ground.",
+      "output": "Simplified: Outside the ground, there are statues of Sir Alf Ramsey and Sir Bobby Robson. Both men used to manage Ipswich Town and the England team."
+    },
+    {
+      "index": 82,
+      "original": "Take the square root of the variance.",
+      "output": "Your simplified version: Find the square root of the variance."
+    },
+    {
+      "index": 83,
+      "original": "Volunteers provided food, blankets, water, children's toys, massages, and a live rock band performance for those at the stadium.",
+      "output": "Your simplified version: Volunteers brought many things to the stadium for the people there. They provided food, blankets, water, and toys. They also offered massages and a live rock band."
+    },
+    {
+      "index": 84,
+      "original": "Vouvray-sur-Huisne is a commune in the Sarthe department in the region of Pays-de-la-Loire in northwestern France.",
+      "output": "Your simplified version: Vouvray-sur-Huisne is a town in northwestern France. It is located in the Sarthe department and the Pays-de-la-Loire region."
+    },
+    {
+      "index": 85,
+      "original": "If there are no strong land use controls, buildings are built along a bypass, converting it into an ordinary town road, and the bypass may eventually become as congested as the local streets it was intended to avoid.",
+      "output": "Your simplified version: Without strict land rules, developers build along a bypass. This turns the bypass into a regular town road. Eventually, it becomes just as crowded as the streets it was supposed to fix."
+    },
+    {
+      "index": 86,
+      "original": "It is also a starting point for people wanting to explore Cooktown, Cape York Peninsula, and the Atherton Tableland.",
+      "output": "Your simplified version: You can also start your trip here to explore Cooktown, Cape York Peninsula, and the Atherton Tableland."
+    },
+    {
+      "index": 87,
+      "original": "Bruises often induce pain but are not normally dangerous.",
+      "output": "Your simplified version: Bruises are often painful, but they are usually not dangerous."
+    },
+    {
+      "index": 88,
+      "original": "None of the authors, contributors, sponsors, administrators, vandals, or anyone else connected with Wikipedia, in any way whatsoever, can be responsible for your use of the information contained in or linked from these web pages.",
+      "output": "Your simplified version: Many people work on Wikipedia, such as authors, sponsors, and editors. However, none of them are responsible for how you use the information found on this website."
+    },
+    {
+      "index": 89,
+      "original": "George Frideric Handel also served as Kapellmeister for George, Elector of Hanover (who eventually became George I of Great Britain).",
+      "output": "Simplified: George Frideric Handel worked for George, the Elector of Hanover. This George later became King George I of Great Britain."
+    },
+    {
+      "index": 90,
+      "original": "Their eyes are quite small, and their visual acuity is poor.",
+      "output": "Your simplified version: Their eyes are small. They do not see very well."
+    },
+    {
+      "index": 91,
+      "original": "They are rivaled as biological materials in toughness only by chitin.",
+      "output": "Simplified: Only chitin is as tough as these biological materials."
+    },
+    {
+      "index": 92,
+      "original": "Oregano is an indispensable ingredient in Greek cuisine.",
+      "output": "Your simplified version: Oregano is a key ingredient in Greek cooking."
+    },
+    {
+      "index": 93,
+      "original": "Tickets can be retailed for National Rail services, the Docklands Light Railway and on Oyster card.",
+      "output": "Simplified: You can buy tickets for National Rail, the Docklands Light Railway, and Oyster cards."
+    },
+    {
+      "index": 94,
+      "original": "These works he produced and published himself, whilst his much larger woodcuts were mostly commissioned work.",
+      "output": "Simplified: He produced and published these works himself. However, most of his larger woodcuts were commissioned by other people."
+    },
+    {
+      "index": 95,
+      "original": "The historical method comprises the techniques and guidelines by which historians use primary sources and other evidence to research and then to write history.",
+      "output": "Simplified: Historians use specific steps to study the past. They look at original evidence and documents to research and write history."
+    },
+    {
+      "index": 96,
+      "original": "The sheer weight of the continental icecap sitting on top of Lake Vostok is believed to contribute to the high oxygen concentration.",
+      "output": "Your simplified version: A thick layer of ice sits on top of Lake Vostok. The weight of this ice is believed to cause the high levels of oxygen in the water."
+    },
+    {
+      "index": 97,
+      "original": "As of 2000, the population was 89,148.",
+      "output": "Your simplified version: In 2000, there were 89,148 people."
+    },
+    {
+      "index": 98,
+      "original": "Aliteracy (sometimes spelled alliteracy) is the state of being able to read but being uninterested in doing so.",
+      "output": "Simplified: Some people can read, but they have no interest in doing it. This is called aliteracy."
+    },
+    {
+      "index": 99,
+      "original": "Mifepristone is a synthetic steroid compound used as a pharmaceutical.",
+      "output": "Your simplified version: Mifepristone is a man-made drug."
+    }
+  ]
+}
